@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bharatiya Bhasha Pariwar | National Conference 2026 | VIT-AP University</title>
+  <meta name="description" content="A Two-Day National Conference on Indian Languages and Shared Expression in the Age of Digital Media and AI. Sponsored by Bharatiya Bhasha Samiti, Ministry of Education, GoI. Organised by VIT-AP University.">
+  <meta name="keywords" content="Bharatiya Bhasha Pariwar, Indian Languages, Conference, AI, NLP, Linguistics, VIT-AP, Amaravati, Bharatiya Bhasha Samiti, Niladri Sekhar Dash, Sushant Kumar Mishra, Naresh Annem">
+
+  <!-- Editorial Classical & Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500;1,700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  
+  <!-- Authentic Regional Script Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@500;700&family=Noto+Serif+Bengali:wght@500;700&family=Noto+Serif+Gurmukhi:wght@500;700&family=Noto+Serif+Gujarati:wght@500;700&family=Noto+Serif+Oriya:wght@500;700&family=Noto+Serif+Telugu:wght@500;700&family=Noto+Serif+Kannada:wght@500;700&family=Noto+Serif+Tamil:wght@500;700&family=Noto+Serif+Malayalam:wght@500;700&family=Noto+Nastaliq+Urdu:wght@500;700&family=Noto+Sans+Ol+Chiki:wght@500&family=Noto+Sans+Meetei+Mayek:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ahom&family=Noto+Sans+Chakma&family=Noto+Sans+Lepcha&family=Noto+Sans+Limbu&family=Noto+Serif+Tibetan&display=swap">
+
+  <!-- Lucide Vector Icons (CDN - zero build step) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Lenis Smooth Scrolling (CDN - zero build step) -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <style>
+    /* ==========================================================================
+       DIGNIFIED HERITAGE GREEN & BONE WHITE DESIGN SYSTEM (NON-AI, NO NEONS)
+       ========================================================================== */
+    :root {
+      --bg: #F8FAF9;
+      --surface: #EFF4F2;
+      --surface-card: #FFFFFF;
+      --ink: #142321;
+      --ink-soft: #2B3D39;
+      --muted: #566864;
+      --line: #D6DFDC;
+      --line-subtle: #E6EDE9;
+      
+      /* The Authentic Old Palette: Deep Pine / Forest Green & Subtle Ochre */
+      --forest-primary: #174E47;
+      --forest-dark: #0D322D;
+      --forest-header: #122421;
+      --forest-accent: #1F5C55;
+      --forest-tint: rgba(23, 78, 71, 0.06);
+      
+      --ochre: #8F5B12;
+      --ochre-light: #B87A1E;
+      --ochre-tint: rgba(143, 91, 18, 0.08);
+
+      --font-display: 'Alegreya', Georgia, serif;
+      --font-body: 'Alegreya Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html.lenis, html.lenis body {
+      height: auto;
+    }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    h1, h2, h3, h4, .font-serif {
+      font-family: var(--font-display);
+      color: var(--ink);
+      font-feature-settings: "kern" 1, "liga" 1;
+    }
+
+    /* ==========================================================================
+       LIQUID GLASSMORPHISM NAVBAR (FIXED ON TOP OF THE SCREEN)
+       ========================================================================== */
+    .liquid-nav-wrapper {
+      position: fixed;
+      top: 14px;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 20px;
+      pointer-events: none;
+    }
+    .liquid-nav {
+      pointer-events: auto;
+      max-width: 1100px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(20px) saturate(170%);
+      -webkit-backdrop-filter: blur(20px) saturate(170%);
+      border: 1px solid rgba(23, 78, 71, 0.16);
+      border-radius: 9999px;
+      padding: 8px 18px 8px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 12px 32px -8px rgba(12, 36, 33, 0.15), 0 2px 8px rgba(0,0,0,0.04);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .liquid-nav:hover {
+      box-shadow: 0 16px 40px -8px rgba(12, 36, 33, 0.2);
+      border-color: rgba(23, 78, 71, 0.28);
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .nav-brand img {
+      height: 34px;
+      width: auto;
+      object-fit: contain;
+    }
+    .nav-divider {
+      height: 20px;
+      width: 1px;
+      background: var(--line);
+    }
+    .nav-brand-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.15;
+      color: var(--forest-primary);
+    }
+    .nav-brand-sub {
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 6px 4px;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--forest-primary);
+    }
+    .nav-links a.active::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 4px;
+      right: 4px;
+      height: 2px;
+      background: var(--forest-primary);
+      border-radius: 9999px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-forest {
+      background: var(--forest-primary);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(23, 78, 71, 0.25);
+    }
+    .btn-forest:hover {
+      background: var(--forest-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(23, 78, 71, 0.32);
+    }
+    .btn-outline {
+      background: transparent;
+      border-color: var(--forest-primary);
+      color: var(--forest-primary);
+    }
+    .btn-outline:hover {
+      background: var(--forest-tint);
+      transform: translateY(-1px);
+    }
+    .btn-hero-primary {
+      background: #E2AE5C;
+      color: #172422;
+      border: 1px solid #E2AE5C;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+    }
+    .btn-hero-primary:hover {
+      background: #F4B860;
+      transform: translateY(-1px);
+    }
+    .btn-hero-ghost {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(8px);
+    }
+    .btn-hero-ghost:hover {
+      background: rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    /* Glass Cards */
+    .glass-card {
+      background: var(--surface-card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 4px 20px -4px rgba(19, 39, 36, 0.05);
+      transition: all 0.28s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(23, 78, 71, 0.35);
+      box-shadow: 0 10px 28px -4px rgba(19, 39, 36, 0.09);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       TOP HERO WITH CAMPUS BACKGROUND
+       ========================================================================== */
+    .hero-campus-wrapper {
+      position: relative;
+      background: linear-gradient(rgba(14, 38, 35, 0.86), rgba(12, 32, 29, 0.88)), url('campus_bg.jpg') center/cover no-repeat fixed;
+      color: #F4F7F6;
+      padding-top: 110px;
+      padding-bottom: 60px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .hero-campus-wrapper h1 {
+      color: #FFFFFF;
+    }
+
+    /* Hero Facts Card (Frosted Glass on Campus BG) */
+    .hero-facts-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+      padding: 24px 28px;
+      max-width: 980px;
+      margin: 0 auto 36px;
+      text-align: left;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Scripts Strip (Frosted Glass on Campus BG) */
+    .scripts-panel-campus {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 24px 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    .scripts-grid {
+      display: grid;
+      grid-template-columns: repeat(9, 1fr);
+      gap: 14px 8px;
+      text-align: center;
+    }
+    .script-item-campus {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      padding: 10px 6px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .script-item-campus:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: #E2AE5C;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    }
+    .script-char-campus {
+      font-size: 34px;
+      line-height: 1.1;
+      color: #F4B860;
+    }
+    .script-title-campus {
+      font-weight: 700;
+      font-size: 13px;
+      color: #FFFFFF;
+    }
+    .script-sub-campus {
+      font-size: 11px;
+      color: #C3D5D0;
+      line-height: 1.25;
+    }
+
+    /* Speaker Cards */
+    .speaker-card {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      transition: all 0.25s ease;
+    }
+    .speaker-card:hover {
+      border-color: var(--forest-primary);
+      box-shadow: 0 6px 20px rgba(23, 78, 71, 0.08);
+      transform: translateY(-2px);
+    }
+    .speaker-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2px solid var(--line);
+      color: var(--forest-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--forest-tint);
+      color: var(--forest-primary);
+      border: 1px solid rgba(23, 78, 71, 0.2);
+    }
+    .badge-ochre {
+      background: var(--ochre-tint);
+      color: var(--ochre);
+      border-color: rgba(143, 91, 18, 0.25);
+    }
+    .badge-hero-ochre {
+      background: rgba(226, 174, 92, 0.18);
+      color: #F4B860;
+      border: 1px solid rgba(226, 174, 92, 0.4);
+    }
+
+    /* Section Styling */
+    section {
+      padding: 80px 0;
+    }
+    .section-header {
+      margin-bottom: 40px;
+    }
+    .section-title {
+      font-size: clamp(2.1rem, 3.8vw, 2.9rem);
+      line-height: 1.15;
+      color: var(--forest-primary);
+      margin-top: 6px;
+    }
+    .section-sub {
+      color: var(--muted);
+      font-size: 16.5px;
+      max-width: 680px;
+      margin-top: 8px;
+    }
+
+    /* Timeline */
+    .timeline-clean {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 200px 1fr auto;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      transition: all 0.2s ease;
+    }
+    .timeline-row:hover {
+      border-color: var(--forest-primary);
+      box-shadow: 0 4px 16px rgba(23, 78, 71, 0.06);
+    }
+    .timeline-date {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--forest-primary);
+    }
+
+    /* Filter Tabs */
+    .tab-btn {
+      padding: 8px 18px;
+      border-radius: 9999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .tab-btn:hover, .tab-btn.active {
+      background: var(--forest-primary);
+      color: #FFFFFF;
+      border-color: var(--forest-primary);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 35, 32, 0.65);
+      backdrop-filter: blur(8px);
+      z-index: 2500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .modal-backdrop.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-box {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 32px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+      transform: translateY(16px);
+      transition: transform 0.25s ease;
+    }
+    .modal-backdrop.active .modal-box {
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE LAYOUT UTILITIES
+       ========================================================================== */
+    .hero-facts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .hero-actions-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 44px;
+    }
+    .concept-grid {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 48px;
+    }
+    .themes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .speakers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    .submission-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+    .registration-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 960px;
+      margin: 0 auto 36px;
+    }
+    .brochure-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+    .brochure-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .venue-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .venue-actions {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .patrons-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+    .footer-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 28px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 36px;
+    }
+    .footer-bottom-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 14px;
+      color: #A8BBB6;
+    }
+    .word-counter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Mobile Drawer Overlay */
+    .mobile-drawer-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(14, 34, 31, 0.98);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      padding: 24px 20px 40px;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+    .mobile-drawer-close {
+      align-self: flex-end;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      font-size: 28px;
+      line-height: 1;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      transition: background 0.2s;
+    }
+    .mobile-drawer-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .mobile-drawer-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      width: 100%;
+      max-width: 320px;
+      justify-content: center;
+    }
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+      max-width: 320px;
+      margin-bottom: 22px;
+    }
+    .mob-link {
+      color: #F0F5F3;
+      font-size: 19px;
+      font-family: var(--font-display);
+      text-decoration: none;
+      padding: 9px 16px;
+      border-radius: 8px;
+      width: 100%;
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .mob-link:hover, .mob-link:active {
+      background: rgba(255, 255, 255, 0.1);
+      color: #E2AE5C;
+    }
+
+    /* ==========================================================================
+       MEDIA QUERIES FOR COMPREHENSIVE RESPONSIVENESS
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .nav-links { display: none; }
+      .mobile-toggle { display: flex !important; }
+      .scripts-grid { grid-template-columns: repeat(6, 1fr); }
+      .hero-facts-grid { grid-template-columns: repeat(2, 1fr); }
+      .registration-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+      .hero-campus-wrapper { padding-top: 96px; }
+      .timeline-row { grid-template-columns: 1fr; gap: 8px; }
+    }
+
+    @media (max-width: 860px) {
+      .concept-grid { grid-template-columns: 1fr; gap: 24px; }
+      .submission-grid { grid-template-columns: 1fr; gap: 24px; }
+      .venue-grid { grid-template-columns: 1fr; gap: 24px; }
+      .patrons-grid { grid-template-columns: 1fr; }
+      .brochure-flex { flex-direction: column; align-items: stretch; text-align: left; }
+      .brochure-actions { width: 100%; flex-direction: row; }
+      .brochure-actions .btn { flex: 1; text-align: center; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 56px 0; }
+      .container { padding: 0 20px; }
+      .scripts-grid { grid-template-columns: repeat(4, 1fr); }
+      .speakers-grid { grid-template-columns: 1fr; }
+      .registration-grid { grid-template-columns: 1fr; max-width: 440px; }
+      .footer-top-row { flex-direction: column; align-items: flex-start; text-align: left; }
+      .footer-top-row > div:last-child { text-align: left; }
+      .footer-bottom-row { flex-direction: column-reverse; align-items: flex-start; }
+      .hero-campus-wrapper {
+        background-attachment: scroll !important; /* Smooth scroll on mobile without iOS zoom bug */
+        padding-top: 88px;
+        padding-bottom: 44px;
+      }
+      .nav-btn-submit { display: none !important; } /* Preserved inside mobile drawer to save navbar space */
+    }
+
+    @media (max-width: 600px) {
+      .liquid-nav-wrapper { top: 8px; padding: 0 10px; }
+      .liquid-nav { padding: 6px 14px; }
+      .nav-brand img { height: 28px; }
+      .nav-brand-title { font-size: 13.5px; }
+      .nav-brand-sub { display: none; }
+      .nav-divider { display: none; }
+      .nav-btn-brochure { padding: 6px 12px !important; font-size: 12px !important; }
+      .nav-btn-brochure span { display: none; }
+      
+      .hero-facts-grid { grid-template-columns: 1fr; gap: 14px; }
+      .hero-actions-group { flex-direction: column; width: 100%; max-width: 340px; margin: 0 auto 36px; }
+      .hero-actions-group .btn { width: 100%; }
+      .brochure-actions { flex-direction: column; width: 100%; }
+      .brochure-actions .btn { width: 100%; }
+      .venue-actions { flex-direction: column; width: 100%; }
+      .venue-actions .btn { width: 100%; }
+      
+      .word-counter-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .speaker-card { padding: 16px; gap: 12px; }
+      .speaker-avatar { width: 50px; height: 50px; font-size: 18px; }
+      
+      .modal-box { padding: 24px 20px; width: 92%; }
+    }
+
+    @media (max-width: 480px) {
+      body { font-size: 16px; }
+      .container { padding: 0 14px; }
+      section { padding: 44px 0; }
+      .section-header { margin-bottom: 28px; }
+      .section-title { font-size: 1.85rem; }
+      .section-sub { font-size: 15px; }
+      
+      .scripts-grid { grid-template-columns: repeat(3, 1fr); gap: 8px 6px; }
+      .script-char-campus { font-size: 26px; }
+      .script-title-campus { font-size: 11.5px; }
+      .script-sub-campus { font-size: 10px; }
+      .script-item-campus { padding: 8px 4px; }
+      
+      .glass-card { padding: 20px 16px !important; }
+      .hero-facts-card { padding: 18px 16px; }
+      .scripts-panel-campus { padding: 18px 12px; }
+      
+      .timeline-date { font-size: 18px; }
+      .btn { padding: 9px 18px; font-size: 13.5px; }
+    }
+
+    @media (max-width: 360px) {
+      .nav-brand-title { font-size: 12px; }
+      .nav-actions { gap: 6px; }
+      .scripts-grid { grid-template-columns: repeat(2, 1fr); }
+      .btn { padding: 8px 14px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       LIQUID GLASSMORPHISM NAVBAR (ALWAYS FIXED AT THE TOP OF THE SCREEN)
+       ========================================================================== -->
+  <div class="liquid-nav-wrapper">
+    <nav class="liquid-nav">
+      <!-- Institutional Logo Lockup -->
+      <a href="#top" class="nav-brand">
+        <img src="vit_logo.png" alt="VIT-AP University Logo">
+        <div class="nav-divider"></div>
+        <div>
+          <div class="nav-brand-title">Bharatiya Bhasha Pariwar</div>
+          <div class="nav-brand-sub">VIT-AP University · 2026</div>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">Concept</a></li>
+        <li><a href="#themes" class="nav-link">Themes</a></li>
+        <li><a href="#speakers" class="nav-link">Speakers</a></li>
+        <li><a href="#submission" class="nav-link">Submissions</a></li>
+        <li><a href="#dates" class="nav-link">Dates</a></li>
+        <li><a href="#registration" class="nav-link">Registration</a></li>
+        <li><a href="#venue" class="nav-link">Venue</a></li>
+        <li><a href="#committee" class="nav-link">Committee</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <a href="brochure.pdf" download="Bharatiya-Bhasha-Pariwar-Conference-Brochure.pdf" class="btn btn-outline nav-btn-brochure" style="padding: 7px 16px; font-size: 13.5px;" title="12-Page Conference Brochure PDF">
+          <i data-lucide="file-text" style="width: 15px; height: 15px;"></i>
+          <span>Brochure PDF</span>
+        </a>
+        <a href="#submission" class="btn btn-forest nav-btn-submit" style="padding: 7px 18px; font-size: 13.5px;">
+          <span>Submit Abstract</span>
+        </a>
+        
+        <!-- Mobile Toggle Button -->
+        <button id="mobile-toggle-btn" class="mobile-toggle" aria-label="Open navigation menu" style="display: none; background: rgba(23, 78, 71, 0.08); border: 1px solid rgba(23, 78, 71, 0.2); border-radius: 50%; width: 38px; height: 38px; color: var(--forest-primary); font-size: 18px; cursor: pointer; align-items: center; justify-content: center;">
+          ☰
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu" class="mobile-drawer-overlay">
+    <button id="close-menu-btn" class="mobile-drawer-close" aria-label="Close navigation menu">&times;</button>
+    <div class="mobile-drawer-header">
+      <img src="vit_logo.png" alt="VIT-AP Logo" style="height: 32px; filter: brightness(0) invert(1);">
+      <div style="font-family: var(--font-display); font-weight: 700; font-size: 16px; color: #fff;">Bharatiya Bhasha Pariwar</div>
+    </div>
+    <div class="mobile-drawer-links">
+      <a href="#about" class="mob-link">Concept Note</a>
+      <a href="#themes" class="mob-link">Thematic Areas</a>
+      <a href="#speakers" class="mob-link">Invited Speakers</a>
+      <a href="#submission" class="mob-link">Author Guidelines</a>
+      <a href="#dates" class="mob-link">Important Dates</a>
+      <a href="#registration" class="mob-link">Registration Fees</a>
+      <a href="#venue" class="mob-link">Venue &amp; Logistics</a>
+      <a href="#committee" class="mob-link">Organising Committee</a>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 280px; margin-top: 10px;">
+      <a href="#submission" class="btn btn-hero-primary mob-link" style="width: 100%; text-align: center;">Submit Abstract</a>
+      <a href="brochure.pdf" download="Bharatiya-Bhasha-Pariwar-Conference-Brochure.pdf" class="btn btn-hero-ghost mob-link" style="width: 100%; text-align: center;">
+        <i data-lucide="download" style="width: 15px; height: 15px;"></i>
+        <span>Download Brochure</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       TOP HERO SECTION: WITH CAMPUS BACKGROUND PHOTOGRAPH & GREEN OVERLAY
+       ========================================================================== -->
+  <header class="hero-campus-wrapper" id="top">
+    <div class="container" style="text-align: center;">
+      
+      <!-- Institutional Leadership Title -->
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; margin-bottom: 24px;">
+        <div style="font-family: var(--font-display); font-style: italic; font-size: clamp(20px, 2.4vw, 27px); color: #E8F2EF; font-weight: 500;">
+          A Two-Day National Conference
+        </div>
+        
+        <div style="font-size: 13px; color: #C2D6D1; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 4px;">
+          under the aegis of the
+        </div>
+        
+        <div style="font-family: var(--font-display); font-weight: 700; font-size: clamp(22px, 3vw, 30px); color: #FFFFFF; line-height: 1.2;">
+          Bharatiya Bhasha Samiti
+        </div>
+        
+        <div style="font-size: 14.5px; color: #CBDDD9;">
+          Ministry of Education, Government of India
+        </div>
+
+        <div style="font-size: 13px; color: #C2D6D1; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px;">
+          organised by the
+        </div>
+
+        <div style="font-family: var(--font-display); font-weight: 700; font-size: clamp(19px, 2.5vw, 24px); color: #FFFFFF;">
+          School of Social Sciences and Humanities
+        </div>
+        <div style="font-size: 15.5px; color: #E8F2EF;">
+          VIT-AP University, Amaravati
+        </div>
+      </div>
+
+      <!-- Call for Papers Badge -->
+      <div style="margin-bottom: 18px;">
+        <span class="badge badge-hero-ochre">CALL FOR PAPERS</span>
+      </div>
+
+      <!-- Conference Title -->
+      <h1 style="font-size: clamp(2.8rem, 6.2vw, 5rem); line-height: 1.05; font-weight: 700; margin-bottom: 16px; text-wrap: balance;">
+        Bharatiya Bhasha Pariwar
+      </h1>
+
+      <p style="font-family: var(--font-display); font-style: italic; font-size: clamp(1.35rem, 2.7vw, 2.2rem); line-height: 1.32; color: #E3EFEA; max-width: 860px; margin: 0 auto 36px; text-wrap: balance;">
+        Indian Languages and Shared Expression in the Age of Digital Media and AI
+      </p>
+
+      <!-- Key Conference Facts Bar (Frosted Glass on Campus BG) -->
+      <div class="hero-facts-card">
+        <div class="hero-facts-grid">
+          
+          <div style="border-left: 3px solid #E2AE5C; padding-left: 14px;">
+            <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C2D6D1;">Dates</div>
+            <div style="font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #FFFFFF;">2 &amp; 3 December 2026</div>
+            <div style="font-size: 13px; color: #C2D6D1;">Two-Day National Conference</div>
+          </div>
+
+          <div style="border-left: 3px solid #E2AE5C; padding-left: 14px;">
+            <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C2D6D1;">Venue</div>
+            <div style="font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #FFFFFF;">VIT-AP University</div>
+            <a href="https://maps.app.goo.gl/cShzf4MvAjJFduwm8" target="_blank" rel="noopener" style="font-size: 13px; color: #F4B860; text-decoration: none; font-weight: 600;">Amaravati, AP (Map) &rarr;</a>
+          </div>
+
+          <div style="border-left: 3px solid #E2AE5C; padding-left: 14px;">
+            <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C2D6D1;">Mode</div>
+            <div style="font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #FFFFFF;">Offline (In Person)</div>
+            <div style="font-size: 13px; color: #C2D6D1;">Scholarly Presentations</div>
+          </div>
+
+          <div style="border-left: 3px solid #F4B860; padding-left: 14px;">
+            <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #F4B860;">Abstracts Due</div>
+            <div style="font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #F4B860;">10 November 2026</div>
+            <div style="font-size: 13px; color: #C2D6D1;">200–250 Words (English)</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="hero-actions-group">
+        <a href="#submission" class="btn btn-hero-primary" style="padding: 13px 32px; font-size: 15.5px;">
+          <span>Submit Your Abstract</span>
+          <i data-lucide="arrow-right" style="width: 17px; height: 17px;"></i>
+        </a>
+        <a href="brochure.pdf" download="Bharatiya-Bhasha-Pariwar-Conference-Brochure.pdf" class="btn btn-hero-ghost" style="padding: 13px 26px; font-size: 15.5px;">
+          <i data-lucide="download" style="width: 17px; height: 17px;"></i>
+          <span>Download Brochure (PDF)</span>
+        </a>
+        <a href="#registration" class="btn btn-hero-ghost" style="padding: 13px 24px; font-size: 15.5px;">
+          <span>Registration Details</span>
+        </a>
+      </div>
+
+      <!-- Script Strip: Authentic Presentation of 18 Indian Scripts -->
+      <div class="scripts-panel-campus">
+        <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: #C3D5D0; margin-bottom: 16px;">
+          Scripts of Indian Languages Represented Across the Subcontinent (Click to Inspect)
+        </div>
+        <div class="scripts-grid" id="scripts-container">
+          <!-- Populated cleanly by JavaScript -->
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       CONCEPT NOTE SECTION (SCHOLARLY, EDITORIAL, ELEGANT)
+       ========================================================================== -->
+  <section id="about" style="background: #FFFFFF; border-bottom: 1px solid var(--line);">
+    <div class="container">
+      
+      <div class="concept-grid">
+        <div>
+          <span class="badge" style="margin-bottom: 12px;">Background</span>
+          <h2 style="font-size: 32px; color: var(--forest-primary); line-height: 1.15;">Concept Note</h2>
+          <div style="font-size: 14px; color: var(--muted); margin-top: 14px; line-height: 1.5;">
+            Linguistic convergence, oral tradition, and modern digital interfaces.
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 20px; font-size: 17.5px; line-height: 1.8; color: var(--ink-soft); max-width: 72ch;">
+          <p>
+            <strong style="color: var(--forest-primary); font-size: 19px;">Multilingualism</strong> has been the ordinary condition of linguistic life in the Indian subcontinent rather than an exception to it. Individuals and communities have routinely used different languages across the domains of home, market, administration, ritual and literary production, and this layered use has been sustained over long periods.
+          </p>
+
+          <p>
+            Through this sustained interaction, Indian languages have come to share elements at several levels: in sound systems and grammatical structure, in lexicon and semantic categories, and in idiom, metaphor and modes of narration. Accounting for these commonalities raises enduring questions for linguistic and cultural scholarship: how genealogical relationship and contact-induced convergence interact, how shared features are transmitted across communities and over time, and how far linguistic commonality reflects shared cultural experience.
+          </p>
+
+          <p>
+            The <strong>Bharatiya Bhasha Pariwar</strong> framework, set out by the Bharatiya Bhasha Samiti, takes this history of interaction as its point of departure. It approaches Indian languages as an interconnected family whose relationships are defined as much by contact and common cultural experience as by descent.
+          </p>
+
+          <div style="background: var(--surface); border-left: 4px solid var(--forest-primary); padding: 18px 22px; border-radius: 4px; font-style: italic; font-family: var(--font-display); font-size: 19px; color: var(--forest-primary);">
+            "Much of that transmission has been oral. Epics, fables, folk narratives, ballads, work songs, proverbs, riddles, lullabies and performance traditions have carried motifs, plots and vocabulary across linguistic boundaries, often apart from any written record."
+          </div>
+
+          <p>
+            This two-day national conference considers these questions under the conditions of the twenty-first century, in which the circulation and study of Indian languages have been substantially reconfigured. Cinema, streaming platforms and social media now carry Indian-language content well beyond the regions in which it originates. Dubbing, subtitling and machine translation mediate a growing share of everyday cross-lingual contact.
+          </p>
+
+          <p>
+            Computational linguistics and natural language processing permit the construction and annotation of large multilingual corpora, the systematic identification of lexical correspondences, and the modelling of translation. However, digital resources remain heavily concentrated in a small number of Indian languages. Questions of representation, dialectal variation, accuracy, consent and community ownership are consequently inseparable from technical ones.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       THEMATIC AREAS (CLEAN, MINIMAL, STRUCTURED GRID WITH SEARCH & FILTER)
+       ========================================================================== -->
+  <section id="themes">
+    <div class="container">
+      
+      <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+        <div>
+          <span class="badge">Scholarly Tracks</span>
+          <h2 class="section-title">Thematic Areas</h2>
+          <p class="section-sub">
+            Papers are invited on, but not limited to, the following 16 themes. Comparative and interdisciplinary work drawing upon multiple Indian languages is especially encouraged.
+          </p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 440px;">
+          <input type="text" id="theme-search-input" placeholder="Search tracks (e.g. AI, folklore, translation)..." 
+                 style="width: 100%; padding: 10px 16px; border: 1px solid var(--line); border-radius: 9999px; font-size: 14px; background: #FFFFFF; color: var(--ink); outline: none;">
+          <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+            <button class="tab-btn active" data-cat="all">All Tracks (16)</button>
+            <button class="tab-btn" data-cat="tech">AI &amp; Computational</button>
+            <button class="tab-btn" data-cat="oral">Oral Traditions</button>
+            <button class="tab-btn" data-cat="ling">Convergence</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 16 Thematic Tracks Clean Grid -->
+      <div id="themes-list" class="themes-grid">
+        <!-- Populated cleanly via JS with live search/filter -->
+      </div>
+
+      <div style="margin-top: 28px; padding: 20px 24px; background: var(--surface); border-radius: 8px; font-size: 15px; color: var(--muted); border-left: 3px solid var(--forest-primary);">
+        <strong style="color: var(--ink);">Disciplines:</strong> The conference invites empirical and theoretical contributions from linguistics, computational linguistics, computer science, data science, literature, folklore, translation studies, media and cultural studies, philosophy, education and allied fields.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       INVITED SPEAKERS & KEYNOTE GUESTS (DIGNIFIED, SCHOLARLY DIRECTORY)
+       ========================================================================== -->
+  <section id="speakers" style="background: #FFFFFF; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="container">
+      
+      <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+        <div>
+          <span class="badge">Distinguished Faculty</span>
+          <h2 class="section-title">Invited Speakers &amp; Guests</h2>
+          <p class="section-sub">
+            Leading scholars and researchers in computational linguistics, language technologies, literature, and Indian languages.
+          </p>
+        </div>
+        <div style="font-size: 14px; color: var(--muted); font-family: var(--font-mono);">
+          Plenary &amp; Keynote Speakers
+        </div>
+      </div>
+
+      <!-- Confirmed Invited Speakers Grid -->
+      <div class="speakers-grid">
+        
+        <!-- Speaker 1 -->
+        <div class="speaker-card">
+          <div class="speaker-avatar">ND</div>
+          <div>
+            <h3 style="font-size: 19px; color: var(--forest-primary); font-weight: 700; line-height: 1.25;">
+              Prof. Niladri Sekhar Dash
+            </h3>
+            <div style="font-size: 14.5px; color: var(--muted); margin-top: 4px;">
+              Indian Statistical Institute (ISI), Kolkata
+            </div>
+            <span class="badge" style="font-size: 11px; margin-top: 8px;">Keynote Speaker</span>
+          </div>
+        </div>
+
+        <!-- Speaker 2 -->
+        <div class="speaker-card">
+          <div class="speaker-avatar">SM</div>
+          <div>
+            <h3 style="font-size: 19px; color: var(--forest-primary); font-weight: 700; line-height: 1.25;">
+              Prof. Sushant Kumar Mishra
+            </h3>
+            <div style="font-size: 14.5px; color: var(--muted); margin-top: 4px;">
+              Jawaharlal Nehru University (JNU), New Delhi
+            </div>
+            <span class="badge" style="font-size: 11px; margin-top: 8px;">Keynote Speaker</span>
+          </div>
+        </div>
+
+        <!-- Speaker 3 -->
+        <div class="speaker-card">
+          <div class="speaker-avatar">NA</div>
+          <div>
+            <h3 style="font-size: 19px; color: var(--forest-primary); font-weight: 700; line-height: 1.25;">
+              Prof. Naresh Annem
+            </h3>
+            <div style="font-size: 14.5px; color: var(--muted); margin-top: 4px;">
+              University of Hyderabad
+            </div>
+            <span class="badge" style="font-size: 11px; margin-top: 8px;">Plenary Speaker</span>
+          </div>
+        </div>
+
+        <!-- Speaker 4 -->
+        <div class="speaker-card">
+          <div class="speaker-avatar">MB</div>
+          <div>
+            <h3 style="font-size: 19px; color: var(--forest-primary); font-weight: 700; line-height: 1.25;">
+              Dr Mendem Bapuji
+            </h3>
+            <div style="font-size: 14.5px; color: var(--muted); margin-top: 4px;">
+              Indian Statistical Institute (ISI), Kolkata
+            </div>
+            <span class="badge" style="font-size: 11px; margin-top: 8px;">Invited Speaker</span>
+          </div>
+        </div>
+
+        <!-- Speaker 5 -->
+        <div class="speaker-card">
+          <div class="speaker-avatar">SK</div>
+          <div>
+            <h3 style="font-size: 19px; color: var(--forest-primary); font-weight: 700; line-height: 1.25;">
+              Dr Sanjay Kumar
+            </h3>
+            <div style="font-size: 14.5px; color: var(--muted); margin-top: 4px;">
+              The English and Foreign Languages University (EFLU), Hyderabad
+            </div>
+            <span class="badge" style="font-size: 11px; margin-top: 8px;">Invited Speaker</span>
+          </div>
+        </div>
+
+        <!-- Additional Speakers Card -->
+        <div class="speaker-card" style="background: var(--surface); border-style: dashed;">
+          <div class="speaker-avatar" style="background: #FFFFFF;">
+            <i data-lucide="user-plus" style="width: 24px; height: 24px;"></i>
+          </div>
+          <div>
+            <h3 style="font-size: 18px; color: var(--forest-primary); font-weight: 700; line-height: 1.25;">
+              Additional Plenary Speakers
+            </h3>
+            <div style="font-size: 14px; color: var(--muted); margin-top: 4px;">
+              Further distinguished guests and session chairs to be announced shortly.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Programme Schedule Note -->
+      <div style="padding: 20px 24px; background: var(--bg); border-radius: 8px; border: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+        <div>
+          <strong style="color: var(--forest-primary); font-size: 16px;">Programme Schedule:</strong>
+          <span style="font-size: 15px; color: var(--muted); margin-left: 6px;">Day 1 (2 Dec 2026) &amp; Day 2 (3 Dec 2026) technical sessions &amp; keynote times will be released in due course.</span>
+        </div>
+        <span class="badge badge-ochre">Programme Pending Announcement</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SUBMISSION GUIDELINES + INTERACTIVE ABSTRACT WORD COUNTER
+       ========================================================================== -->
+  <section id="submission">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">Author Instructions</span>
+        <h2 class="section-title">Submission Guidelines</h2>
+        <p class="section-sub">
+          Abstracts of 200 to 250 words must be submitted via email on or before 10 November 2026.
+        </p>
+      </div>
+
+      <div class="submission-grid">
+        
+        <!-- Checklist Requirements -->
+        <div class="glass-card" style="padding: 32px;">
+          <h3 style="font-size: 21px; color: var(--forest-primary); margin-bottom: 18px;">
+            Submission Requirements
+          </h3>
+          
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: var(--ink-soft);">
+            <li style="display: flex; gap: 10px; align-items: baseline;">
+              <span style="color: var(--forest-primary); font-weight: 700;">•</span>
+              <span><strong>Paper Title:</strong> Definitive academic title of the research paper.</span>
+            </li>
+            <li style="display: flex; gap: 10px; align-items: baseline;">
+              <span style="color: var(--forest-primary); font-weight: 700;">•</span>
+              <span><strong>Five Keywords:</strong> Key language, methodology, and domain tags.</span>
+            </li>
+            <li style="display: flex; gap: 10px; align-items: baseline;">
+              <span style="color: var(--forest-primary); font-weight: 700;">•</span>
+              <span><strong>Author Credentials:</strong> Name, designation, and institutional affiliation.</span>
+            </li>
+            <li style="display: flex; gap: 10px; align-items: baseline;">
+              <span style="color: var(--forest-primary); font-weight: 700;">•</span>
+              <span><strong>Email Address:</strong> Corresponding author's active email.</span>
+            </li>
+            <li style="display: flex; gap: 10px; align-items: baseline;">
+              <span style="color: var(--forest-primary); font-weight: 700;">•</span>
+              <span><strong>Biographical Note:</strong> Short academic bio of up to 100 words.</span>
+            </li>
+          </ul>
+
+          <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line-subtle); font-size: 14.5px; color: var(--muted);">
+            Prepared in <strong>Times New Roman, font size 12, with 1.5 line spacing</strong>. Research on any Indian language is welcome; abstracts must be in English.
+          </div>
+        </div>
+
+        <!-- Direct Email Submission Card -->
+        <div class="glass-card" style="padding: 32px; display: flex; flex-direction: column; justify-content: space-between; background: var(--bg);">
+          <div>
+            <h3 style="font-size: 21px; color: var(--forest-primary); margin-bottom: 14px;">
+              Email Submission Address
+            </h3>
+            
+            <p style="font-size: 15.5px; color: var(--muted); margin-bottom: 20px;">
+              Submit your document as an email attachment (.doc, .docx, or .pdf) to the conference coordinators:
+            </p>
+
+            <div style="background: #FFFFFF; border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px;">
+              <span id="email-text" style="font-family: var(--font-mono); font-size: 15px; color: var(--forest-primary); font-weight: 600; word-break: break-all;">
+                bharatiyabhasha.conference@vitap.ac.in
+              </span>
+              <button id="copy-email-btn" class="btn btn-outline" style="padding: 6px 14px; font-size: 13px;">
+                Copy Email
+              </button>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; color: var(--muted);">
+              <div>• Presentations will be <strong>20 minutes</strong> in length and delivered in person.</div>
+              <div>• AI tool usage in writing must be fully disclosed; papers undergo AI-content screening.</div>
+              <div>• Submissions without complete author credentials will not be considered.</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <a href="mailto:bharatiyabhasha.conference@vitap.ac.in?subject=[BBP%202026%20Abstract%20Submission]%20-%20%3CYour%20Paper%20Title%3E" class="btn btn-forest" style="width: 100%;">
+              Open Email in Mail Client &rarr;
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Author Helper: Live Abstract Word Count Validator -->
+      <div class="glass-card" style="padding: 28px; background: var(--surface);">
+        <div class="word-counter-header">
+          <div>
+            <h4 style="font-size: 18px; color: var(--forest-primary);">Interactive Abstract Word Count Checker</h4>
+            <p style="font-size: 14px; color: var(--muted);">Paste your abstract text below to verify that it meets the required 200–250 words criterion.</p>
+          </div>
+          <div id="word-count-badge" style="font-family: var(--font-mono); font-size: 14px; font-weight: 700; padding: 6px 14px; border-radius: 9999px; background: #FFFFFF; border: 1px solid var(--line); color: var(--muted);">
+            0 words (Target: 200–250)
+          </div>
+        </div>
+        <textarea id="abstract-textarea" placeholder="Paste your abstract here to test word count..." 
+                  style="width: 100%; height: 110px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 8px; font-family: var(--font-body); font-size: 15px; color: var(--ink); background: #FFFFFF; resize: vertical; outline: none;"></textarea>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       IMPORTANT DATES (ELEGANT, MINIMAL TIMELINE)
+       ========================================================================== -->
+  <section id="dates" style="background: #FFFFFF; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">Milestones</span>
+        <h2 class="section-title">Important Dates</h2>
+        <p class="section-sub">
+          Key dates for abstract notification, paper submission, and conference dates.
+        </p>
+      </div>
+
+      <div style="max-width: 900px; margin: 0 auto;">
+        <ul class="timeline-clean">
+          
+          <li class="timeline-row" style="border-left: 4px solid var(--ochre);">
+            <div class="timeline-date" style="color: var(--ochre);">10 November 2026</div>
+            <div>
+              <div style="font-size: 18px; font-weight: 700; color: var(--ink);">Abstract Submission Deadline</div>
+              <div style="font-size: 14px; color: var(--muted);">200 to 250 words English abstract via email</div>
+            </div>
+            <span class="badge badge-ochre">Upcoming</span>
+          </li>
+
+          <li class="timeline-row">
+            <div class="timeline-date">15 November 2026</div>
+            <div>
+              <div style="font-size: 18px; font-weight: 700; color: var(--ink);">Notification of Acceptance</div>
+              <div style="font-size: 14px; color: var(--muted);">Acceptance letters and registration link dispatched</div>
+            </div>
+            <span class="badge">Peer Review</span>
+          </li>
+
+          <li class="timeline-row">
+            <div class="timeline-date">25 November 2026</div>
+            <div>
+              <div style="font-size: 18px; font-weight: 700; color: var(--ink);">Full Paper Submission</div>
+              <div style="font-size: 14px; color: var(--muted);">Complete research manuscripts due</div>
+            </div>
+            <span class="badge">Camera-Ready</span>
+          </li>
+
+          <li class="timeline-row" style="border-left: 4px solid var(--forest-primary); background: #FAFDFB;">
+            <div class="timeline-date" style="color: var(--forest-primary);">2 &amp; 3 December 2026</div>
+            <div>
+              <div style="font-size: 19px; font-weight: 700; color: var(--forest-primary);">Conference Dates</div>
+              <div style="font-size: 14px; color: var(--muted);">Two days of technical tracks and keynotes at VIT-AP</div>
+            </div>
+            <span class="badge" style="background: var(--forest-primary); color: #fff;">Event</span>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       REGISTRATION & PARTICIPATION TIERS
+       ========================================================================== -->
+  <section id="registration">
+    <div class="container">
+      
+      <div class="section-header" style="text-align: center; max-width: 680px; margin-left: auto; margin-right: auto;">
+        <span class="badge">Registration Fees</span>
+        <h2 class="section-title">Participation Structure</h2>
+        <p class="section-sub" style="margin-left: auto; margin-right: auto;">
+          Subsidized academic delegate fees supported by Bharatiya Bhasha Samiti &amp; VIT-AP University.
+        </p>
+      </div>
+
+      <div class="registration-grid">
+        
+        <!-- Students -->
+        <div class="glass-card" style="padding: 32px 24px; text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px;">Students</div>
+            <h3 style="font-size: 20px; color: var(--ink); margin-bottom: 16px;">UG &amp; PG Students</h3>
+            <div style="font-family: var(--font-display); font-size: 42px; font-weight: 700; color: var(--forest-primary); line-height: 1; margin-bottom: 20px;">
+              ₹0 <span style="font-size: 15px; color: var(--muted); font-weight: 400;">No Fee</span>
+            </div>
+            <p style="font-size: 14.5px; color: var(--muted); line-height: 1.5; margin-bottom: 20px;">
+              No registration fee for undergraduate and postgraduate students attending the sessions.
+            </p>
+          </div>
+          <div style="padding: 8px; background: var(--surface); border-radius: 9999px; font-size: 13px; font-weight: 600; color: var(--forest-primary);">
+            Complimentary Access
+          </div>
+        </div>
+
+        <!-- Research Scholars -->
+        <div class="glass-card" style="padding: 32px 24px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; border-color: var(--forest-primary); box-shadow: 0 8px 28px -4px rgba(23, 78, 71, 0.12);">
+          <div>
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--forest-primary); margin-bottom: 8px;">Paper Presenters</div>
+            <h3 style="font-size: 20px; color: var(--ink); margin-bottom: 16px;">Research Scholars</h3>
+            <div style="font-family: var(--font-display); font-size: 42px; font-weight: 700; color: var(--forest-primary); line-height: 1; margin-bottom: 20px;">
+              ₹300
+            </div>
+            <p style="font-size: 14.5px; color: var(--muted); line-height: 1.5; margin-bottom: 20px;">
+              Registration fee for research scholars presenting accepted papers at the conference.
+            </p>
+          </div>
+          <div style="padding: 8px; background: var(--forest-primary); color: #fff; border-radius: 9999px; font-size: 13px; font-weight: 600;">
+            ₹300 Per Delegate
+          </div>
+        </div>
+
+        <!-- Faculty & Industry -->
+        <div class="glass-card" style="padding: 32px 24px; text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px;">Faculty &amp; Delegates</div>
+            <h3 style="font-size: 20px; color: var(--ink); margin-bottom: 16px;">Faculty &amp; Industry</h3>
+            <div style="font-family: var(--font-display); font-size: 42px; font-weight: 700; color: var(--forest-primary); line-height: 1; margin-bottom: 20px;">
+              ₹400
+            </div>
+            <p style="font-size: 14.5px; color: var(--muted); line-height: 1.5; margin-bottom: 20px;">
+              Registration fee for academic faculty and industry participants.
+            </p>
+          </div>
+          <div style="padding: 8px; background: var(--surface); border-radius: 9999px; font-size: 13px; font-weight: 600; color: var(--forest-primary);">
+            ₹400 Per Delegate
+          </div>
+        </div>
+
+      </div>
+
+      <div style="max-width: 760px; margin: 0 auto; text-align: center; padding: 18px 24px; background: var(--surface); border-radius: 8px; font-size: 14.5px; color: var(--muted);">
+        Registration details, including the registration payment link and QR code, will be shared with participants and authors with the notification of acceptance on <strong>15 November 2026</strong>.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONFERENCE BROCHURE DOWNLOAD
+       ========================================================================== -->
+  <section id="brochure" style="background: #FFFFFF; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="container">
+      
+      <div class="glass-card" style="padding: 36px 40px; border-left: 6px solid var(--forest-primary); background: #FFFFFF;">
+        <div class="brochure-flex">
+          
+          <div style="max-width: 640px;">
+            <span class="badge" style="margin-bottom: 8px;">Official Document</span>
+            <h2 style="font-size: 28px; color: var(--forest-primary); margin-bottom: 8px;">Conference Brochure (PDF)</h2>
+            <p style="font-size: 15.5px; color: var(--muted); line-height: 1.6;">
+              The brochure brings together the call for papers, thematic areas, submission guidelines, registration details, organising committee and a note on the host university. Prepared for distribution by email and print (12 Pages, 1.1 MB).
+            </p>
+          </div>
+
+          <div class="brochure-actions">
+            <a href="brochure.pdf" download="Bharatiya-Bhasha-Pariwar-Conference-Brochure.pdf" class="btn btn-forest" style="padding: 12px 24px;">
+              <i data-lucide="download" style="width: 17px; height: 17px;"></i>
+              <span>Download Brochure (PDF)</span>
+            </a>
+            <a href="brochure.pdf" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 12px 20px;">
+              View PDF
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       VENUE & ACCOMMODATION (MAP & DETAILS)
+       ========================================================================== -->
+  <section id="venue">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">Campus Location</span>
+        <h2 class="section-title">Venue &amp; Accommodation</h2>
+        <p class="section-sub">
+          VIT-AP University campus located in the capital region of Amaravati, Andhra Pradesh.
+        </p>
+      </div>
+
+      <div class="venue-grid">
+        
+        <!-- Address & Accommodation details -->
+        <div class="glass-card" style="padding: 32px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="font-size: 22px; color: var(--forest-primary); margin-bottom: 12px;">VIT-AP University</h3>
+            <p style="font-size: 16px; color: var(--ink-soft); line-height: 1.6; margin-bottom: 24px;">
+              Inavolu, Beside AP Secretariat,<br>
+              Amaravati, Andhra Pradesh – 522237, India.
+            </p>
+
+            <div style="border-top: 1px solid var(--line); padding-top: 20px;">
+              <h4 style="font-size: 18px; color: var(--forest-primary); margin-bottom: 8px;">Campus Accommodation</h4>
+              <p style="font-size: 15px; color: var(--muted); line-height: 1.6;">
+                Accommodation for outstation participants is available inside the university campus hostels, on a <strong>first-come, first-served</strong> basis. Accommodation charges are not covered by the registration fee and will be announced shortly.
+              </p>
+            </div>
+          </div>
+
+          <div class="venue-actions">
+            <a href="https://maps.app.goo.gl/cShzf4MvAjJFduwm8" target="_blank" rel="noopener" class="btn btn-forest" style="padding: 10px 20px;">
+              Get Directions (Google Maps) &rarr;
+            </a>
+            <button id="copy-venue-btn" class="btn btn-outline" style="padding: 10px 18px;">
+              Copy Address
+            </button>
+          </div>
+        </div>
+
+        <!-- Clean Interactive Map Embed -->
+        <div class="glass-card" style="padding: 0; overflow: hidden; min-height: 340px;">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.663185366487!2d80.50153447594966!3d16.492543928616143!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a35f27d40f21c55%3A0x1490e58710330b7f!2sVIT-AP%20University!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0; min-height: 340px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="VIT-AP University Campus Map">
+          </iframe>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ORGANISING COMMITTEE & LEADERSHIP DIRECTORY
+       ========================================================================== -->
+  <section id="committee" style="background: #FFFFFF; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="badge">Governance</span>
+        <h2 class="section-title">Organising Committee</h2>
+        <p class="section-sub">
+          Academic leadership and coordinating committee from the School of Social Sciences &amp; Humanities.
+        </p>
+      </div>
+
+      <!-- Patrons Row -->
+      <div class="patrons-grid">
+        
+        <div class="glass-card" style="padding: 24px; text-align: center;">
+          <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--ochre); margin-bottom: 6px;">Chief Patron</div>
+          <div style="font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--forest-primary);">Prof. P. Arulmozhivarman</div>
+          <div style="font-size: 13.5px; color: var(--muted); margin-top: 4px;">Vice Chancellor (I/C), VIT-AP University</div>
+        </div>
+
+        <div class="glass-card" style="padding: 24px; text-align: center;">
+          <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--ochre); margin-bottom: 6px;">Patron</div>
+          <div style="font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--forest-primary);">Dr Jagadish Chandra Mudiganti</div>
+          <div style="font-size: 13.5px; color: var(--muted); margin-top: 4px;">Registrar, VIT-AP University</div>
+        </div>
+
+        <div class="glass-card" style="padding: 24px; text-align: center;">
+          <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--ochre); margin-bottom: 6px;">Head of Department</div>
+          <div style="font-family: var(--font-display); font-size: 19px; font-weight: 700; color: var(--forest-primary);">Dr Sanziou Boro</div>
+          <div style="font-size: 13.5px; color: var(--muted); margin-top: 4px;">HoD Humanities, SSSH, VIT-AP University</div>
+        </div>
+
+      </div>
+
+      <!-- Convenors Card -->
+      <div class="glass-card" style="padding: 28px; background: #FFFFFF; border-left: 4px solid var(--forest-primary); margin-bottom: 32px;">
+        <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--forest-primary); margin-bottom: 6px;">Convenors &amp; Local Coordinators</div>
+        <div style="font-family: var(--font-display); font-size: 21px; font-weight: 700; color: var(--ink); margin-bottom: 6px;">
+          Dr Purnendu Bikash Debnath, Dr Chandan Vishwas &amp; Dr Debosmita Biswas
+        </div>
+        <div style="font-size: 14.5px; color: var(--muted);">
+          School of Social Sciences and Humanities, VIT-AP University · Phone / WhatsApp: <strong style="color: var(--ink);">+91 9581419566</strong>
+        </div>
+      </div>
+
+      <!-- Committee Members -->
+      <div class="glass-card" style="padding: 28px; background: #FFFFFF;">
+        <div style="font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 16px;">
+          Committee Members
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px 12px; font-size: 14.5px; color: var(--ink-soft);">
+          <span>Dr Rakhi NK,</span>
+          <span>Dr Deepjoy Katuwal,</span>
+          <span>Dr Sudesh Manger,</span>
+          <span>Dr Ann Mary George,</span>
+          <span>Dr Raghavi,</span>
+          <span>Dr Pragya Sengupta,</span>
+          <span>Dr Dheeraj Kumar,</span>
+          <span>Dr Ritesh Ranjan,</span>
+          <span>Dr Shinjini Chakraborty,</span>
+          <span>Dr Naveen Ranjan,</span>
+          <span>Dr Inzamul Sarkar,</span>
+          <span>Dr Charu Waliyan,</span>
+          <span>Dr Soumyadeep Chakraborty,</span>
+          <span>Dr Anindita Roy,</span>
+          <span>Dr Rafael Gonzalez Macho,</span>
+          <span>Dr Rajesh Halavath,</span>
+          <span>Dr Sharanya Ghosh,</span>
+          <span>Dr Amar Ramesh Wayal,</span>
+          <span>Dr Anupama A.P</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       DIGNIFIED FOOTER (INSTITUTIONAL PARTNERS & METADATA)
+       ========================================================================== -->
+  <footer style="background: var(--forest-header); color: #E3EDE9; padding: 60px 0 36px; border-top: 1px solid rgba(255,255,255,0.1);">
+    <div class="container">
+      
+      <div class="footer-top-row">
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <div style="background: #FFFFFF; padding: 8px 18px; border-radius: 6px;">
+            <img src="vit_logo.png" alt="VIT-AP University Logo" style="height: 38px; width: auto; object-fit: contain;">
+          </div>
+          <div>
+            <div style="font-family: var(--font-display); font-size: 18px; font-weight: 700; color: #FFFFFF;">VIT-AP University</div>
+            <div style="font-size: 13px; color: #A8BBB6;">Amaravati, Andhra Pradesh</div>
+          </div>
+        </div>
+
+        <div style="text-align: right;">
+          <div style="font-family: var(--font-display); font-size: 18px; font-weight: 700; color: #FFFFFF;">Bharatiya Bhasha Samiti</div>
+          <div style="font-size: 13px; color: #A8BBB6;">Ministry of Education, Government of India</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>
+          Sponsored by the Bharatiya Bhasha Samiti, Ministry of Education, Government of India. Organised by the School of Social Sciences and Humanities, VIT-AP University.
+        </div>
+        <a href="#top" style="color: #FFFFFF; text-decoration: none; font-weight: 600;">
+          Back to Top &uarr;
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Script Details Modal -->
+  <div id="script-modal-backdrop" class="modal-backdrop">
+    <div class="modal-box">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+        <div id="modal-char" style="font-size: 64px; line-height: 1; color: var(--forest-primary);">अ</div>
+        <button id="modal-close-x" style="background: none; border: none; font-size: 24px; color: var(--muted); cursor: pointer;">&times;</button>
+      </div>
+      <h3 id="modal-title" style="font-size: 24px; color: var(--forest-primary); margin-bottom: 6px;">Devanagari</h3>
+      <div id="modal-langs" style="font-size: 14.5px; color: var(--muted); margin-bottom: 16px;">Languages: Hindi, Marathi, Bodo</div>
+      <p id="modal-info" style="font-size: 14px; color: var(--ink-soft); line-height: 1.6; background: var(--surface); padding: 14px; border-radius: 8px; margin-bottom: 20px;">
+        This writing system forms one of the central pillars of Indian linguistic heritage, exhibiting structural and orthographic unity across regional languages.
+      </p>
+      <button id="modal-close-btn" class="btn btn-forest" style="width: 100%;">Close</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" style="position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(100px); background: #152220; color: #fff; padding: 12px 24px; border-radius: 9999px; font-size: 14px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); z-index: 3000; transition: transform 0.3s ease; pointer-events: none;">
+    Copied to clipboard
+  </div>
+
+  <!-- Client Script -->
+  <script>
+    (function () {
+      // 1. Initialize Lenis Smooth Scroll
+      if (typeof Lenis !== 'undefined') {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          direction: 'vertical',
+          smooth: true,
+        });
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+      }
+
+      // Initialize Lucide Icons
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
+
+      // 18 Regional Scripts Data
+      const SCRIPTS = [
+        { char: 'अ', name: 'Devanagari', langs: 'Hindi, Marathi, Bodo', font: 'Noto Serif Devanagari' },
+        { char: 'ا', name: 'Perso-Arabic', langs: 'Urdu, Kashmiri', font: 'Noto Nastaliq Urdu' },
+        { char: 'ਅ', name: 'Gurmukhi', langs: 'Punjabi', font: 'Noto Serif Gurmukhi' },
+        { char: 'અ', name: 'Gujarati', langs: 'Gujarati', font: 'Noto Serif Gujarati' },
+        { char: 'ଅ', name: 'Odia', langs: 'Odia', font: 'Noto Serif Oriya' },
+        { char: 'অ', name: 'Assamese–Bengali', langs: 'Assamese, Bengali', font: 'Noto Serif Bengali' },
+        { char: 'ᱚ', name: 'Ol Chiki', langs: 'Santali', font: 'Noto Sans Ol Chiki' },
+        { char: 'ꯀ', name: 'Meetei Mayek', langs: 'Manipuri', font: 'Noto Sans Meetei Mayek' },
+        { char: '𑜒', name: 'Ahom', langs: 'Tai Ahom', font: 'Noto Serif Ahom' },
+        { char: '𑄃', name: 'Chakma', langs: 'Chakma', font: 'Noto Sans Chakma' },
+        { char: 'A', name: 'Roman', langs: 'Khasi, Garo, Mizo', font: 'Alegreya' },
+        { char: 'ཨ', name: 'Tibetan', langs: 'Bhoti, Ladakhi', font: 'Noto Serif Tibetan' },
+        { char: 'ᰀ', name: 'Lepcha', langs: 'Lepcha', font: 'Noto Sans Lepcha' },
+        { char: 'ᤀ', name: 'Limbu', langs: 'Limbu', font: 'Noto Sans Limbu' },
+        { char: 'అ', name: 'Telugu', langs: 'Telugu', font: 'Noto Serif Telugu' },
+        { char: 'ಅ', name: 'Kannada', langs: 'Kannada', font: 'Noto Serif Kannada' },
+        { char: 'அ', name: 'Tamil', langs: 'Tamil', font: 'Noto Serif Tamil' },
+        { char: 'അ', name: 'Malayalam', langs: 'Malayalam', font: 'Noto Serif Malayalam' }
+      ];
+
+      // 16 Thematic Tracks
+      const THEMES = [
+        { id: 1, cat: 'ling', title: 'Contact, convergence and areal features in Indian languages' },
+        { id: 2, cat: 'ling', title: 'Interconnection among Indian languages: theoretical and methodological approaches' },
+        { id: 3, cat: 'oral', title: 'Oral traditions, epic and folk narrative, and performance as vehicles of shared expression' },
+        { id: 4, cat: 'oral', title: 'Shared motifs, metaphors, proverbs and conceptual vocabulary across Indian languages' },
+        { id: 5, cat: 'oral', title: 'Language in everyday cultural life: kinship, ritual, festival and foodways' },
+        { id: 6, cat: 'media', title: 'Indian languages in digital media, social media and online cultures' },
+        { id: 7, cat: 'media', title: 'Cinema, translation, dubbing and subtitling across Indian languages' },
+        { id: 8, cat: 'oral', title: 'Song, music and the circulation of lyrical forms' },
+        { id: 9, cat: 'tech', title: 'Computational linguistics and natural language processing for Indian languages' },
+        { id: 10, cat: 'tech', title: 'Machine learning, large language models and speech technologies for Indian languages' },
+        { id: 11, cat: 'tech', title: 'Machine translation and cross-lingual information retrieval' },
+        { id: 12, cat: 'tech', title: 'Computational approaches to comparative analysis of narrative, lexicon and meaning' },
+        { id: 13, cat: 'tech', title: 'Multilingual corpora, digital archives and the documentation of lesser-known languages' },
+        { id: 14, cat: 'ling', title: 'Scripts, digitisation and multilingual interfaces' },
+        { id: 15, cat: 'ling', title: 'Mother tongues and multilingual education' },
+        { id: 16, cat: 'tech', title: 'Ethics, representation, bias and community ownership in language technologies' }
+      ];
+
+      // Populate Clean Scripts Strip
+      const scriptsBox = document.getElementById('scripts-container');
+      const modalBackdrop = document.getElementById('script-modal-backdrop');
+      const modalChar = document.getElementById('modal-char');
+      const modalTitle = document.getElementById('modal-title');
+      const modalLangs = document.getElementById('modal-langs');
+      const modalCloseX = document.getElementById('modal-close-x');
+      const modalCloseBtn = document.getElementById('modal-close-btn');
+
+      SCRIPTS.forEach(s => {
+        const item = document.createElement('div');
+        item.className = 'script-item-campus';
+        item.innerHTML = `
+          <div class="script-char-campus" style="font-family: '${s.font}', serif;">${s.char}</div>
+          <div class="script-title-campus">${s.name}</div>
+          <div class="script-sub-campus">${s.langs.split(',')[0]}</div>
+        `;
+        item.addEventListener('click', () => {
+          modalChar.textContent = s.char;
+          modalChar.style.fontFamily = `'${s.font}', serif`;
+          modalTitle.textContent = s.name + ' Script';
+          modalLangs.textContent = 'Languages Written: ' + s.langs;
+          modalBackdrop.classList.add('active');
+        });
+        scriptsBox.appendChild(item);
+      });
+
+      function closeModal() {
+        modalBackdrop.classList.remove('active');
+      }
+      modalCloseX.addEventListener('click', closeModal);
+      modalCloseBtn.addEventListener('click', closeModal);
+      modalBackdrop.addEventListener('click', (e) => {
+        if (e.target === modalBackdrop) closeModal();
+      });
+
+      // Populate Themes with Search & Filter
+      const themesList = document.getElementById('themes-list');
+      const searchInput = document.getElementById('theme-search-input');
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      let currentCategory = 'all';
+
+      function renderThemesList() {
+        const keyword = (searchInput.value || '').trim().toLowerCase();
+        themesList.innerHTML = '';
+        const filtered = THEMES.filter(t => {
+          const matchCat = currentCategory === 'all' || t.cat === currentCategory;
+          const matchKeyword = !keyword || t.title.toLowerCase().includes(keyword);
+          return matchCat && matchKeyword;
+        });
+
+        if (filtered.length === 0) {
+          themesList.innerHTML = '<div style="grid-column: 1 / -1; padding: 24px; text-align: center; color: var(--muted);">No matching tracks found.</div>';
+          return;
+        }
+
+        filtered.forEach(t => {
+          const card = document.createElement('div');
+          card.className = 'glass-card';
+          card.style.padding = '22px 24px';
+          card.innerHTML = `
+            <div style="font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--ochre); margin-bottom: 6px;">TRACK ${String(t.id).padStart(2, '0')}</div>
+            <div style="font-size: 16.5px; font-weight: 600; color: var(--forest-primary); line-height: 1.45;">${t.title}</div>
+          `;
+          themesList.appendChild(card);
+        });
+      }
+      renderThemesList();
+
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          tabBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentCategory = btn.dataset.cat;
+          renderThemesList();
+        });
+      });
+      searchInput.addEventListener('input', renderThemesList);
+
+      // Abstract Word Count Checker
+      const textarea = document.getElementById('abstract-textarea');
+      const badge = document.getElementById('word-count-badge');
+      textarea.addEventListener('input', () => {
+        const words = textarea.value.trim().split(/\s+/).filter(Boolean).length;
+        if (words === 0) {
+          badge.textContent = '0 words (Target: 200–250)';
+          badge.style.color = 'var(--muted)';
+          badge.style.borderColor = 'var(--line)';
+        } else if (words >= 200 && words <= 250) {
+          badge.textContent = `✓ ${words} words (Optimal Length!)`;
+          badge.style.color = '#15803d';
+          badge.style.borderColor = '#15803d';
+        } else if (words < 200) {
+          badge.textContent = `${words} words (${200 - words} more needed)`;
+          badge.style.color = 'var(--ochre)';
+          badge.style.borderColor = 'var(--ochre)';
+        } else {
+          badge.textContent = `${words} words (${words - 250} over limit)`;
+          badge.style.color = '#b91c1c';
+          badge.style.borderColor = '#b91c1c';
+        }
+      });
+
+      // Toast feedback
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.style.transform = 'translateX(-50%) translateY(0)';
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.style.transform = 'translateX(-50%) translateY(100px)';
+        }, 2800);
+      }
+
+      // Copy email
+      document.getElementById('copy-email-btn').addEventListener('click', () => {
+        const text = document.getElementById('email-text').textContent.trim();
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('Email address copied to clipboard');
+        });
+      });
+
+      // Copy venue
+      document.getElementById('copy-venue-btn').addEventListener('click', () => {
+        const addr = 'VIT-AP University, Inavolu, Beside AP Secretariat, Amaravati, Andhra Pradesh – 522237';
+        navigator.clipboard.writeText(addr).then(() => {
+          showToast('Campus address copied to clipboard');
+        });
+      });
+
+      // Mobile Drawer Toggle
+      // Mobile Drawer Toggle with Scroll Locking
+      const mobileBtn = document.getElementById('mobile-toggle-btn');
+      const closeBtn = document.getElementById('close-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      function openMobileMenu() {
+        mobileMenu.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      }
+      function closeMobileMenu() {
+        mobileMenu.style.display = 'none';
+        document.body.style.overflow = '';
+      }
+
+      mobileBtn.addEventListener('click', openMobileMenu);
+      closeBtn.addEventListener('click', closeMobileMenu);
+      document.querySelectorAll('.mob-link').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      // Scroll Spy for Navbar
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = document.querySelectorAll('section[id], header[id]');
+      window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(sec => {
+          const top = sec.offsetTop - 120;
+          if (window.scrollY >= top && window.scrollY < top + sec.offsetHeight) {
+            current = sec.getAttribute('id');
+          }
+        });
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${current}`) {
+            link.classList.add('active');
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
