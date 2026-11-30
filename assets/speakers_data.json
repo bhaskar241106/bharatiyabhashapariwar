@@ -1,0 +1,291 @@
+[
+  {
+    "id": "kodagunti",
+    "name": "Prof. Basavaraja Kodagunti",
+    "badge": "Chief Guest",
+    "category": "leadership",
+    "photo": "assets/speakers/prof_basavaraja_kodagunti.jpg",
+    "initials": "BK",
+    "designation": "Director, Central Institute of Indian Languages (CIIL), Mysuru, Ministry of Education, Government of India; Professor, Department of Kannada, Central University of Karnataka, Kalaburagi",
+    "title": "Common Cultural Roots, Diverse Linguistic Expressions: Digital Possibilities for Exploring Indian Languages",
+    "keywords": [
+      "Dravidian linguistics",
+      "Language policy",
+      "Old Kannada",
+      "Digital corpora",
+      "Semantic exploration"
+    ],
+    "bio": "For more than two decades Prof. Basavaraja Kodagunti has pursued a question this conference also asks: how the languages of India stand in relation to one another. His doctoral work at the University of Mysore traced the historical development of case markers in Kannada, and the enquiry has since widened into Dravidian linguistics, the Indian grammatical tradition and language policy. A sustained concern for languages with few speakers has taken him to the Centre for Endangered Languages at Kalaburagi, which he coordinated, to a survey of the minor languages of the Kalyana Karnataka region, and to a sketch grammar of Koracha. Some fifty books in Kannada and English have come of this work, with more than eighty papers. He was Chief Editor of the Kannada-Kannada-English Dictionary for Oxford University Press, and now directs Nuru Ayama-Nuru Pustaka, two hundred volumes on the Kalyana Karnataka region. His present work turns to digital corpora and the AI-driven analysis of Old Kannada. The Dr. Ha.Ma.Na. Prashasti and a Bhasha Fellowship for work on Indian grammars are among his honours.",
+    "abstract": "Having studied Akkamahadevi, a medieval Kannada writer, I find her language dense and layered, offering multiple possibilities of interpretation. She belongs to the twelfth century, a period in which hundreds of Kannada writers composed literary works in diverse genres. Many ideas, concepts and themes were articulated through rich, idiomatic expressions. What is particularly interesting is that several contemporary writers, as well as writers from later periods extending into the twentieth century, employed similar ideas, concepts and themes, each expressing them in their own distinctive ways. A closer comparative study of these expressions suggests that they may have drawn upon a shared intellectual and cultural source, while adapting and reinterpreting it in response to different regional traditions, cultic practices, historical contexts and periods.\n\nMore remarkably, similar ideas, concepts and themes are found across other medieval Indian languages, from Tamil in the south to Kashmiri in the north, including Telugu, Marathi, and several other linguistic traditions. Further examination reveals that many of these themes were also widely present in folk literature, while their philosophical foundations have parallels in Sanskrit, Prakrit and their various medieval forms. What emerges is a sense of continuity and commonality across linguistic regions, where ideas and expressions flow through a shared cultural landscape while retaining their distinctive linguistic characteristics. This may be compared to a river that flows through different geographical regions; its course remains continuous, yet it acquires a distinct character in each landscape through which it passes.\n\nThis question may be approached through Saussure’s concepts of langue and parole, which distinguish between the underlying system of language and its individual manifestations. Extending this distinction beyond the individual, I propose the idea of the internal and external linguistic capacities of a culture. A common cultural experience at the deeper level manifests itself through diverse linguistic and expressive forms at the external level. This shared cultural core also enables speakers of different languages to connect with, identify with and participate in a broader cultural continuum, transcending the boundaries and linguistic differences that distinguish their respective languages.\n\nUnderstanding these interconnected linguistic and cultural dimensions requires extensive multilingual datasets and digital tools that enable parallel mapping, comparative analysis and deeper semantic exploration across Indian languages. Integrating morphological, syntactic and semantic analysis through such technologies can open up new research possibilities for tracing shared cultural foundations while recognising the distinctive expressions of individual languages."
+  },
+  {
+    "id": "sarraju",
+    "name": "Prof. R. S. Sarraju",
+    "badge": "Guest of Honour",
+    "category": "leadership",
+    "photo": "assets/speakers/prof_rs_sarraju.jpg",
+    "initials": "RS",
+    "designation": "Former Pro Vice-Chancellor, University of Hyderabad; Retired Professor of Hindi and Head, Centre for Dalit, Adivasi and Translation Studies",
+    "title": "Bharatiya Bhasha Pariwar: Reimagining Indian Languages through AI, Digital Archives and Language Technologies",
+    "keywords": [
+      "Functional Hindi",
+      "Translation Studies",
+      "Multilingual Corpora",
+      "Digital Archives",
+      "Endangered Languages"
+    ],
+    "bio": "Prof. R. S. Sarraju is an eminent Hindi scholar, translator, and academic administrator, specialising in Functional Hindi, Translation Studies, and Comparative Indian Literature. He served as Pro Vice-Chancellor of the University of Hyderabad until September 2023 and was Professor of Hindi at the university until December 2023. His academic engagements include teaching at prestigious universities in Russia during his deputation to the Jawaharlal Nehru Cultural Centre, Embassy of India, Moscow. He has authored eight books, published over forty research papers, and translated literary and scholarly works between Hindi and Telugu, contributing significantly to inter-language literary exchange. He has guided 19 doctoral and 23 M.Phil. scholars and served on several national academic and governmental bodies, including Hindi advisory committees of the Government of India. In recognition of his contributions to Hindi language and literature, he received the Ministry of Human Resource Development award in 1989 and the Dr. George Grierson Award from the Government of Bihar in 2015.",
+    "abstract": "The linguistic diversity of India reflects a long history of interaction, exchange and shared cultural expression among its languages. The Bharatiya Bhasha Pariwar framework offers an opportunity to understand Indian languages as an interconnected linguistic and cultural continuum. In this context, the rapid advancement of artificial intelligence (AI), digital archives and language technologies presents new possibilities for documenting, preserving and promoting India's linguistic heritage. This paper examines the potential of emerging technologies in strengthening the interconnectedness of Indian languages through digital documentation, multilingual corpora, machine translation, natural language processing (NLP) and AI-driven language resources.\n\nIt particularly highlights the significance of these technologies in bringing lesser-known, tribal and endangered languages into the digital domain. The paper also addresses challenges concerning data representation, linguistic diversity, cultural context and the limited availability of digital resources for many Indian languages. It argues that technological interventions must be informed by linguistic knowledge, cultural sensitivity and community participation. By bringing together perspectives from linguistics, digital humanities and computational technologies, the paper explores how the Bharatiya Bhasha Pariwar framework can contribute to an inclusive digital ecosystem that recognises, preserves and advances the shared linguistic heritage of India."
+  },
+  {
+    "id": "phani-krishna",
+    "name": "Dr. Phani Krishna",
+    "badge": "Academic Coordinator, BBS",
+    "category": "leadership",
+    "photo": "assets/speakers/dr_phani_krishna.jpg",
+    "initials": "PK",
+    "designation": "Assistant Professor, Department of Linguistics, University of Delhi; Academic Coordinator, Bharatiya Bhasha Samiti, Ministry of Education",
+    "title": "Bharatiya Bhasha Pariwar: Theoretical Concept and Linguistic Framework",
+    "keywords": [
+      "BBS Framework",
+      "Equistratum Model",
+      "Samanvaya",
+      "Decolonized Linguistics",
+      "Civilizational Continuity"
+    ],
+    "bio": "Dr. P. Phani Krishna is an Assistant Professor in the Department of Linguistics, University of Delhi, and an emerging voice in Indian linguistics. His work bridges linguistics, cognitive science, cultural history, and the lived realities of multilingual India. With a foundation in both theoretical and applied linguistics, he is widely recognised for illuminating how languages carry memory, culture, and worldviews across generations. His research spans cognition, visual impairment, language, culture, metaphor, and sound systems, with recent work exploring language evolution, language policy, education, and cultural continuity. He is particularly interested in understanding Indian languages and their organic unity within the framework of the Bharatiya Bhasha Pariwar, combining scholarly depth with meaningful public engagement.",
+    "abstract": "The Bharatiya Bhasha Pariwar (BBP) framework endeavours to move beyond colonial and Eurocentric classifications, such as Indo-Aryan, Dravidian, classical/vernacular, and major/minor, which have historically imposed artificial hierarchies and binaries on India’s linguistic traditions, neglecting the subcontinent’s intrinsic multilingualism. Colonial philology, particularly through the Aryan Invasion Theory and the genealogical “family tree” model, constructed oppositional categories that reduced Indian languages to mere objects of European comparison, thereby distorting the civilizational significance of languages such as Sanskrit, Tamil, and various tribal languages.\n\nIndian languages have developed within a dynamic cultural ecology, akin to rivers that converge and diverge, sustaining a continuum that encompasses Vedic hymns, Sangam literature, Bhakti poetry, oral tribal narratives, and multiple versions of the Rāmāyaṇa and Mahābhārata. Consequently, Bharatiya Bhasha Pariwar advocates for an equistratum model in which no language is hierarchically superior, but all contribute to a shared semantic, aesthetic, and philosophical continuum animated by Bharatiyata. By recognizing each language as a co-creator of knowledge and cultural meaning, Bharatiya Bhasha Pariwar dissolves divisive binaries, such as Aryan versus Dravidian or Sanskrit versus other Indian languages, in to a vision of samanvaya (harmony), and promotes a decolonized linguistic paradigm that reclaims India’s linguistic unity as a marker of civilizational continuity rather than fragmentation."
+  },
+  {
+    "id": "dash",
+    "name": "Prof. Niladri Sekhar Dash",
+    "badge": "Invited Speaker",
+    "category": "tech",
+    "photo": "assets/speakers/prof_niladri_sekhar_dash.jpg",
+    "initials": "ND",
+    "designation": "Professor, Linguistic Research Unit, Indian Statistical Institute (ISI), Kolkata; Visiting Scholar, University of Reading, UK",
+    "title": "Role of Contextualized and Decontextualized Information in Word Sense Disambiguation",
+    "keywords": [
+      "Word Sense Disambiguation",
+      "Corpus Linguistics",
+      "Semantics",
+      "Lexicology",
+      "Applied NLP"
+    ],
+    "bio": "Prof. Dr. Niladri Sekhar Dash heads the Linguistic Research Unit at the Indian Statistical Institute, Kolkata. His areas of research are oriented towards corpus-based development of digital linguistic resources and materials; empirical evidence-based investigation of the cognitive complexities embedded in lexical collocations across domains; knowledge representation in structured linguistic text materials; operational interfaces involving technology, artificial intelligence, and language; development of digital profiles for minority languages and cultures for global visualization and sustainable development; sociocognitive implications of linguistic malpractices in digital social media; empowerment of backward language communities with knowledge transfer and sharing; and restoration of indigenous knowledge systems for knowledge-based societies. At present, he is a Visiting Scholar at the School of Psychology & Clinical Language Sciences, University of Reading, UK (2024 to 2027). To his credit, he has published 23 research monographs, 200+ research papers, delivered lectures and taught courses in 190+ universities and institutions in India and abroad.",
+    "abstract": "Context carries maximum importance in word sense understanding and disambiguation. It not only triggers variations of sense but also supplies valuable insights to know why and how word senses do vary. Due to this function, it draws considerable attention both from the mainstream linguistic domains like semantics and lexicology, as well as in many applied linguistic domains like language technology, language teaching, machine translation, information retrieval, machine learning, cognitive linguistics, and discourse analysis.\n\nKeeping this information in the background, this talk likes to make an empirical attempt to explore the nature, type, and role of contexts in word sense understanding and disambiguation. In contrast to propositions of earlier scholars, it identifies four types of contexts that are capable of triggering sense variations of various types for words. It also argues that language corpora are useful and essential resources to provide the necessary information to identify all types of contexts as well as understand their roles in sense variation of words. In certain situations, reference to local context is useful. However, references to other contexts (e.g., sentential, topical, and global) are imperative for deciphering the possible sense variations embedded in words used in various kinds of texts produced by language users."
+  },
+  {
+    "id": "mishra",
+    "name": "Prof. Sushant Kumar Mishra",
+    "badge": "Invited Speaker",
+    "category": "culture",
+    "photo": "assets/speakers/prof_sushant_kumar_mishra.jpg",
+    "initials": "SM",
+    "designation": "Professor, Centre for French and Francophone Studies, School of Language, Literature and Culture Studies, Jawaharlal Nehru University (JNU), New Delhi",
+    "title": "Aporia in Humanities: Differential or Integral",
+    "keywords": [
+      "Comparative Literature",
+      "Semiotics",
+      "Natyasastra",
+      "Translation Studies",
+      "Oriental Perspectives"
+    ],
+    "bio": "Prof. Sushant Kumar Mishra teaches at the Centre for French and Francophone Studies, School of Language, Literature and Culture Studies, Jawaharlal Nehru University, where he has also been Chairperson of the Centre. He was Dean of the School of Languages and Literature at Nalanda University from 2024 to 2025. He holds doctorates in English and in French, the first reading T. S. Eliot's Four Quartets within an Indian theoretical framework and the second reading Rimbaud's Illuminations, and his M.Phil. took up the semiotics of abhinaya in the Natyasastra. Semiotics in the Indian and Western traditions, translation studies and comparative literature have remained his central concerns. He works between Maithili, Bhojpuri, Hindi, English, French, Spanish, Portuguese, Sanskrit and Latin, has supervised twenty-two doctoral theses, and holds the KATHA Translator's Award for a translation from Maithili and research fellowships of the Instituto Camões, Lisbon.",
+    "abstract": "In the present age, the discipline of Humanities is at a critical juncture in India. The two different axes criss-cross the debates which lead to a puzzled scenario, even though the society has been clear in its choices and ideas. On the one hand, the outlandish ideas decide the methodologies of our research in Humanities while the focus on indigenous even in the foreign ideas make us search for our own models of thought and creativity.\n\nThe other important puzzle is the creativity in the digitisation process of life which might appear to limit us to numbers and number games. These perplexing situations lead us to some kind of impasse in the development of our world outlook. This paper discusses the impasse and examines the intellectual possibilities in light of the oriental perspectives on understanding language, linguistics and humanities."
+  },
+  {
+    "id": "annem",
+    "name": "Prof. Naresh Annem",
+    "badge": "Invited Speaker",
+    "category": "tech",
+    "photo": "assets/speakers/prof_naresh_annem.jpg",
+    "initials": "NA",
+    "designation": "Professor and Head, Centre for Applied Linguistics and Translation Studies (CALTS), University of Hyderabad",
+    "title": "Multilingualism, Translation and AVT in the Age of Digital Media and AI",
+    "keywords": [
+      "Audiovisual Translation (AVT)",
+      "Machine Translation",
+      "Speech Synthesis",
+      "Dubbing & Subtitling",
+      "Low-Resource Languages"
+    ],
+    "bio": "Prof. Naresh Annem teaches at the Centre for Applied Linguistics and Translation Studies, University of Hyderabad, where he is also Deputy Dean for Students’ Welfare. He taught earlier at the University of Agricultural Sciences, Bengaluru, and holds an MPhil and a PhD from the University of Hyderabad. A translator and editor, he has carried out commissions for the Sahitya Akademi, the National Translation Mission, the Bharatiya Bhasha Samiti, the NCTE and CSIR-NIScPR. For the Sahitya Akademi he has translated the short stories of Peddibhotla Subbaramaiah, and Rachapalem Chandrashekara Reddy’s Mana Navalalu Mana Kathanikalu, into English. His publications include Translation in India: Post-independence Perspectives. He is currently an Associate Fellow of the Indian Institute of Advanced Study, Shimla, for 2024 to 2026.",
+    "abstract": "The rapid advancement of digital media and artificial intelligence (AI) is transforming the ways languages are used, translated, and disseminated across linguistic and cultural boundaries. In multilingual societies such as India, these developments offer significant opportunities to promote linguistic diversity, improve accessibility, and facilitate intercultural communication. This paper examines the evolving relationship between multilingualism, translation, and audiovisual translation (AVT) in the digital age, with particular emphasis on the role of AI-driven technologies.\n\nIt explores how machine translation, automatic speech recognition, speech synthesis, subtitling, and dubbing are reshaping translation practices and expanding access to multilingual content across digital platforms. The paper also examines the challenges associated with these technologies, including linguistic inequality, cultural representation, contextual accuracy, and the underrepresentation of low-resource languages. Particular attention is given to the need for human expertise in ensuring translation quality, cultural sensitivity, and linguistic authenticity. By examining the opportunities and limitations of AI-mediated translation, the paper argues for a human-centred and inclusive technological approach that recognises multilingualism as a resource for knowledge creation, cultural preservation, and equitable digital participation."
+  },
+  {
+    "id": "sanjay-kumar",
+    "name": "Dr Sanjay Kumar",
+    "badge": "Invited Speaker",
+    "category": "culture",
+    "photo": "assets/speakers/dr_sanjay_kumar.jpg",
+    "initials": "SK",
+    "designation": "Assistant Professor, Department of French and Francophone Studies, School of European Languages, The English and Foreign Languages University (EFLU), Hyderabad",
+    "title": "Framing Translation: Paratextual Elements in French-Hindi Literary Transfer",
+    "keywords": [
+      "French-Hindi translation",
+      "paratext",
+      "Gérard Genette",
+      "literary translation",
+      "translatorial choices"
+    ],
+    "bio": "Dr Sanjay Kumar has taught theatre and poetry for sixteen years in the Department of French and Francophone Studies at the English and Foreign Languages University (EFLU), Hyderabad. He holds a doctorate in Swiss French literature from Jawaharlal Nehru University and has supervised seven doctoral theses. He has published twelve books and some thirty articles in French, English and Hindi. As a translator he has brought five French novels into Hindi, among them works by Patrick Modiano and Mohamed Mbougar Sarr, together with Jean Anouilh’s play Antigone. In September 2026 he published, with five other translators under the direction of Annie Montaut, the Hindi translation of Franck Bouysse’s Buveur de vent, as Hawakhor from Vani Prakashan. He has delivered some thirty lectures at universities across the country. He cofounded the journal Réflexions in 2014 and continues as its editor.",
+    "abstract": "This paper examines paratextual elements in translation in French-to-Hindi translation in selected texts: La plus secrète mémoire des hommes by Mohamed Mbougar Sarr, Hygiène de l’assassin by Amélie Nothomb, and Jean Anouilh’s play Antigone. Gérard Genette, in his seminal text Paratexts: Thresholds of Interpretation, distinguishes between peritext (elements physically associated with the book such as title, preface, cover) and epitext (materials circulating outside the book, such as interviews).\n\nTranslation introduces another layer of complexity as it involves not only the translation of existing paratexts but also the creation of new ones in the process: explanatory notes, prefaces, new titles, blurbs, translator’s notes on the author, cultural context or translatorial choices. Some of these decisions may be the result of a collaboration with the publisher or imposed by the publisher. The whole translated work can be considered as a paratext for the source text. What happens to paratextual elements when a work enters another literary system, and how does it create interpretative possibilities? This paper argues that publishers and translators frame the translated work for Hindi readers and demonstrates this through an analysis of paratextual elements in my own translations."
+  },
+  {
+    "id": "bapuji",
+    "name": "Dr Mendem Bapuji",
+    "badge": "Invited Speaker",
+    "category": "heritage",
+    "photo": "assets/speakers/dr_mendem_bapuji.jpg",
+    "initials": "MB",
+    "designation": "Assistant Professor, Linguistic Research Unit, Indian Statistical Institute (ISI), Kolkata",
+    "title": "Patterns of Language Contact and Convergence in Ollari Gadaba and Indi/Ave: A Case for Linguistic Tolerance and Unity",
+    "keywords": [
+      "Linguistic tolerance",
+      "convergence",
+      "language maintenance",
+      "Ollari Gadaba",
+      "Janjatiya languages"
+    ],
+    "bio": "Dr Mendem Bapuji is Assistant Professor Grade I at the Linguistic Research Unit, Indian Statistical Institute, Kolkata. He holds an M.Phil. and a Ph.D. in Applied Linguistics from the University of Hyderabad. His research interests include descriptive linguistics, language documentation, language contact and Janjatiya languages. He has published widely in national and international journals and co-authored A Descriptive Grammar of Ollari Gadaba (2025), which received the Best Monograph Award on Dravidian Tribes from the International School of Dravidian Linguistics. He previously served at the University of Hyderabad and Berhampur University, and is at present an Executive Committee Member of the Linguistic Society of India and Associate Editor of the Indian Journal of Applied Linguistics.",
+    "abstract": "Ollari Gadaba and Indi/Ave are considered as Janajatiya languages in South Odisha. The present paper deals with how Patterns of Language Contact lead to grammatical and lexical convergence in both languages. Several such features confronted while documenting Ollari Gadaba and Indi/Ave are discussed with data collected from the field studies.\n\nThough Ollari Gadaba and Indi/Ave belong to so called Eurocentric classification of Dravidian languages, they have accommodated several non-Dravidian features and play the role of donor and beneficiary simultaneously. Along with the discussion on several non-Dravidian features, this paper also sheds light on how Ollari Gadaba and Indi/Ave borrowed both from Odia and Munda still maintaining their unique original patterns. Finally, the paper concludes by stating how the languages of Odisha are travelling towards unity rather than diversity."
+  },
+  {
+    "id": "male",
+    "name": "Dr Shiva Ram Male",
+    "badge": "Invited Speaker",
+    "category": "tech",
+    "photo": "assets/speakers/dr_shiva_ram_male.jpg",
+    "initials": "SM",
+    "designation": "Assistant Professor, School of Medical Sciences, University of Hyderabad",
+    "title": "Shades of Meaning: Exploring Colour Semantics and Cultural Expression in Indian LLM Responses",
+    "keywords": [
+      "Colour Semantics",
+      "Cognitive Semantics",
+      "Large Language Models",
+      "Cultural Linguistics",
+      "AI Multilingualism"
+    ],
+    "bio": "Dr Shiva Ram Male works on colour vision, and on the ways culture and cognition shape what the eye reports. His doctoral thesis on that subject, at the University of Hyderabad, won the Prof. Krothapalli Ravindranath Gold Medal for the best PhD thesis, and he went on to a postdoctoral fellowship at the Schepens Eye Research Institute, Harvard Medical School, on projects funded by the National Institutes of Health. Fellowships have taken him to the University of Oxford, and he has been supported by the ARVO Foundation and the Indian Academy of Sciences. He has published more than thirty papers in international peer-reviewed journals, together with two book chapters and work on systematic reviews and health policy. He also holds a postgraduate diploma in cyber law and intellectual property rights, and a design patent from the Indian Patent Office for the RISHIVA Colour Pulse Illusion.",
+    "abstract": "This talk examines the universality and cultural specificity of colour semantics in Indian languages through the responses generated by Large Language Models (LLMs). It explores how colour terms such as red, white, black, green, and saffron convey meanings that transcend linguistic boundaries while simultaneously reflecting culturally embedded interpretations. Drawing on perspectives from cognitive semantics, linguistic universals, and cultural linguistics, the discussion considers whether LLMs recognize common semantic associations across Indian languages and how effectively they represent variations shaped by cultural contexts, metaphorical expressions, and social practices.\n\nThe talk further addresses the emerging role of artificial intelligence in mediating multilingual communication and representing shared human conceptual experiences. As LLMs increasingly participate in the production and interpretation of language, their responses provide an opportunity to investigate how universal semantic tendencies and culturally specific meanings are represented in computational systems. At the same time, differences in AI-generated interpretations raise questions about linguistic inclusivity, cultural sensitivity, and the preservation of semantic diversity in digital environments.\n\nBy bringing together colour semantics, Indian linguistic diversity, and AI-generated language, the talk contributes to the broader discussion of the universality of language in the age of digital media and artificial intelligence. It argues that the universality of language need not imply uniformity of meaning; rather, it can be understood through the interplay of shared human cognition, cultural experience, and diverse linguistic expressions."
+  },
+  {
+    "id": "chakraburtty",
+    "name": "Dr Subha Chakraburtty",
+    "badge": "Invited Speaker",
+    "category": "culture",
+    "photo": "assets/speakers/dr_subha_chakraburtty.jpg",
+    "initials": "SC",
+    "designation": "Assistant Professor, Human Sciences Research Centre, International Institute of Information Technology (IIIT-H), Hyderabad",
+    "title": "Translating the Table, Feeding the Machine",
+    "keywords": [
+      "Translation",
+      "Foodways",
+      "Kinship",
+      "Large Language Models",
+      "South Asian Literature"
+    ],
+    "bio": "Dr. Subha Chakraburtty is Assistant Professor of English Literature and Gender Studies, Humanities at International Institute of Information Technology (IIIT) Hyderabad. She holds a PhD in Translation Studies from the University of Hyderabad. Her research explores translation, posthumanism, gender and emerging technologies, with a particular interest in how literary and cultural narratives negotiate changing relations between humans, technology, and the more-than-human world with a focus on South Asian and comparative Global South literatures.",
+    "abstract": "Every language maintains a domestic archive. It preserves the vernacular term for the dish that resists codification, the festival name that bears the sedimented history of migration, and the unequal economies of giving and receiving through which kinship is enacted. Anthropology has long treated the meal as a text. Mary Douglas identified in it a code whose syntax is reiterated at every sitting, and Janet Carsten has argued that kinship is produced through the daily labour of feeding.\n\nThis talk contends that this code is now being read back to us by machines. Large language models are trained on what has been inscribed about food and family; textual residues (recipes, greetings) rather than the embodied practices, tacit knowledge and silences from which they derive. What they return is fluent and faintly foreign, a ritual with its hospitality intact and its obligations removed. Placing translation studies beside feminist accounts of domestic labour and the memory work of South Asian fiction, the talk interrogates what is lost when the untranslatable is smoothed into the probable, and who is called upon, unseen and unremunerated, to provide the context the machine lacks. It further asks whether these technologies, in a diasporic kitchen or a dying dialect, might enable a form of hospitality in Derrida’s sense, a welcome that risks the stranger."
+  },
+  {
+    "id": "mohinani",
+    "name": "Dr Urvashi Mohinani",
+    "badge": "Invited Speaker",
+    "category": "culture",
+    "photo": "assets/speakers/dr_urvashi_mohinani.jpg",
+    "initials": "UM",
+    "designation": "Assistant Professor, Department of Fine and Performing Arts, GITAM School of Humanities and Social Sciences, Visakhapatnam",
+    "title": "From Bhasha to Bhava: Exploring Indian Linguistic Diversity and Shared Cultural Expression through Bharatanatyam in the Age of Digital Media and Artificial Intelligence",
+    "keywords": [
+      "Bharatanatyam",
+      "Bhasha",
+      "Bhava",
+      "linguistic diversity",
+      "digital media",
+      "artificial intelligence",
+      "cultural expression"
+    ],
+    "bio": "Dr Urvashi Mohinani is a Bharatanatyam practitioner, contemporary dancer and researcher, and a certified Dance and Movement Therapist. At GITAM, Visakhapatnam, she teaches and curates programmes in dance, performance studies and interdisciplinary arts. She has performed across India and abroad, including as a TEDx performer and speaker. Her choreographic work includes three original productions, Milaap, Darpana and Sati Daha, which explore the meeting of heritage, narrative and contemporary aesthetics. She has presented papers at national and international conferences, and has contributed book chapters, journal articles and essays on performance, pedagogy and cultural discourse. Her practice and her scholarship together pursue a dialogue between tradition, innovation and well-being in the performing arts.",
+    "abstract": "India’s linguistic diversity finds a unique form of expression through Bharatanatyam, where language transcends words and becomes embodied through movement, gesture, and emotion. This talk explores the relationship between bhasha (language) and bhava (emotional expression), examining how compositions in languages such as Tamil, Telugu, Sanskrit, Hindi and Kannada communicate shared cultural, literary, and devotional meanings through abhinaya and rasa.\n\nIt further investigates how digital media and artificial intelligence can facilitate multilingual access, documentation, and dissemination of Bharatanatyam while addressing the challenges of translating cultural nuances and embodied knowledge. The talk positions Bharatanatyam as a bridge between linguistic diversity and shared cultural understanding in an increasingly digital world."
+  },
+  {
+    "id": "dwivedi",
+    "name": "Dr Amitabh Vikram Dwivedi",
+    "badge": "Invited Speaker",
+    "category": "heritage",
+    "photo": "assets/speakers/dr_amitabh_vikram_dwivedi.jpg",
+    "initials": "AD",
+    "designation": "Associate Professor, School of Languages and Literature, and Dean, Humanities and Social Sciences, Shri Mata Vaishno Devi University, Katra, Jammu and Kashmir",
+    "title": "Documenting Underrepresented Languages for Community Revitalization",
+    "keywords": [
+      "Field linguistics",
+      "language documentation",
+      "language revitalization",
+      "oral traditions",
+      "intergenerational transmission"
+    ],
+    "bio": "Dr Amitabh Vikram Dwivedi is Associate Professor in the School of Languages and Literature and Dean of Humanities and Social Sciences at Shri Mata Vaishno Devi University. His work runs across language documentation and descriptive grammar, cultural studies, and the languages and communities of South Asia, with a sustained concern for endangered and minority cultures and for the knowledge held within them. He is co-director of the ICSSR project A Comprehensive Study of Culture, Philosophy, Literature, and Language of Jammu and Kashmir. His books, edited volumes, encyclopedia entries, chapters and papers have appeared with Springer Nature, SAGE, Rowman and Littlefield, and ABC-CLIO, and are held in university libraries including those of Stanford and Princeton. He is also certified by Harvard University in the art of writing and public speaking, a concern that carries into his teaching on academic writing and communication.",
+    "abstract": "What happens after a linguist records a story, transcribes a conversation, or compiles a dictionary? This talk examines how field linguistics can help speakers of lesser-known languages pass them on to younger generations. It introduces practical methods for recording everyday conversations, oral histories, songs, and accounts of local practices. These materials show how people use language to tell stories, address one another, and share knowledge about the places they live.\n\nThe talk traces how a recording can become a resource for language learning. A recorded story, for example, can be transcribed and translated, paired with its original audio, and used in a listening session where younger learners hear the storyteller’s phrasing and practise retelling the story in their own words. The talk also considers how speakers and contributors can decide what to record, who may access the materials, and how they may be used. It argues that documentation can support revitalization when it creates opportunities for people to hear, learn, and use the language in settings that matter to them."
+  },
+  {
+    "id": "kishore-kumar",
+    "name": "Prof. T. Kishore Kumar",
+    "badge": "Invited Speaker",
+    "category": "tech",
+    "photo": "assets/speakers/prof_t_kishore_kumar.jpg",
+    "initials": "TK",
+    "designation": "Department of Electronics and Communication Engineering, National Institute of Technology (NIT), Warangal",
+    "title": "AI for Indian Languages: Natural Language Processing, Large Language Models and Speech Technologies",
+    "keywords": [
+      "Indian Languages",
+      "Natural Language Processing",
+      "Large Language Models",
+      "Machine Learning",
+      "Speech Technologies"
+    ],
+    "bio": "Prof. T. Kishore Kumar works on speech and image processing, and on the artificial intelligence and machine learning that now underpin them. He took his doctorate in signal processing in 2004, and his research since has turned on intelligent systems for healthcare monitoring, neurological disorders, assistive communication and defence, including 3D object detection with LiDAR. Projects he has led have been funded by MeitY, DRDO, SERB, Intel, SPARC and the Army Technology Board, and he has published forty-eight papers in SCI-indexed journals and as many at international conferences. He has held visiting professorships at the Asian Institute of Technology in Bangkok, Tallinn University of Technology and ESIGELEC Rouen. Before joining NIT Warangal he served as Technical Officer in the Cabinet Secretariat, Prime Minister’s Office.",
+    "abstract": "Artificial Intelligence (AI) is creating new opportunities for the development and advancement of Indian languages through Natural Language Processing (NLP), Large Language Models (LLMs), and Speech Technologies. Natural Language Processing enables computers to understand, analyse, and process text in multiple Indian languages, supporting applications such as machine translation, sentiment analysis, text summarization, and multilingual information retrieval.\n\nLarge Language Models and machine learning techniques enable intelligent language generation, question-answering systems, conversational AI, and multilingual virtual assistants. Speech technologies, including automatic speech recognition, speech-to-text conversion, and text-to-speech synthesis, support voice-based communication and interaction in regional languages. These technologies have promising applications in healthcare, education, agriculture, digital governance, and smart communication systems. However, challenges such as limited language datasets, regional dialect variations, code-mixing, and multilingual representation need further attention. Integrating these technologies can help develop accessible, efficient, and inclusive AI solutions while promoting the preservation and wider use of Indian languages in the digital era."
+  },
+  {
+    "id": "yadav",
+    "name": "Dr Tanvi Yadav",
+    "badge": "Invited Speaker",
+    "category": "heritage",
+    "photo": "assets/speakers/dr_tanvi_yadav.jpg",
+    "initials": "TY",
+    "designation": "Assistant Professor, School of Law, and Dean, Forensic Justice and Policy Studies, National University of Forensic Sciences- Delhi Campus",
+    "title": "Constitutional Linguistic Rights in India",
+    "keywords": [
+      "Constitutional Law",
+      "Linguistic Rights",
+      "Linguistic Minorities",
+      "Traditional Knowledge",
+      "Jurisprudence"
+    ],
+    "bio": "Dr. Tanvi Yadav is an Assistant Professor in the School of Law, Forensic Justice and Policy Studies, National University of Forensic Sciences- Delhi Campus. She received her Ph.D. in Law from the Central University of Rajasthan with Senior Research Fellowship of UGC. She worked on violence against Schedule Tribe and Caste women in Rajasthan, India. Her research interests span Gender Justice, Caste and Tribal Studies, Traditional Knowledge, Constitutional Law, Criminal Law, and Human Rights. She has published 20 papers in various journals and books and working on national and international projects. She has presented her research work at various National and International platforms. She has delivered various training lectures to the pan India officials of Criminal Justice System.",
+    "abstract": "Language is considered a marker of our identity and an essential medium through which individuals understand and interpret their social world. Language is not merely a collection of words but it reflects the culture, history and civilisation of the society. When a language is on the verge of extinction, it means that the art, literature, culture and civilisation of a society is also going to be extinct.\n\nIndia is widely recognised as one of the most linguistically diverse countries in the world. Linguistic rights in India can be seen from three different perspectives, firstly how we have accepted and adopted diverse language culture in our governance after independence, secondly what protections we have provided to linguistic minorities and lastly how we have advanced our linguistic culture through constitutional and jurisprudential mandates. In this paper, all these three aspects will be discussed with relevant constitutional provisions and case laws."
+  },
+  {
+    "id": "bhagti",
+    "name": "Dr Heera Bhagti",
+    "badge": "Invited Speaker",
+    "category": "heritage",
+    "photo": "assets/speakers/dr_heera_bhagti.jpg",
+    "initials": "HB",
+    "designation": "Assistant Professor, Commerce, Govt PG College, Rampur Bushahr, Himachal Pradesh",
+    "title": "Kinnaur’s Linguistic Landscape: Everyday Multilingualism, Social Relations, Challenges, and Prospects",
+    "keywords": [
+      "Kinnaur",
+      "multilingualism",
+      "oral traditions",
+      "language policy",
+      "intergenerational transmission",
+      "mother-tongue education",
+      "linguistic diversity"
+    ],
+    "bio": "Heera Bhagti is an Assistant Professor of Commerce at Govt PG College, Rampur Bushahr, Himachal Pradesh. She completed her PhD from Himachal Pradesh University, Shimla, where her research examined cropping patterns and socioeconomic development in the tribal areas of Himachal Pradesh. Her work focuses on the lives and livelihoods of mountain communities, particularly in Kinnaur and Lahaul–Spiti. She has published a book and several research papers on agriculture, regional development and changing social practices. Her interest in the people and traditions of Kinnaur also extends to local languages, marriage customs and the ways in which cultural knowledge is passed from one generation to another.",
+    "abstract": "Kinnaur, a mountainous district of Himachal Pradesh, is home to several languages, diverse communities and rich oral traditions. Language here is closely connected with family relationships, village life, festivals, marriage ceremonies and everyday social interactions. However, these patterns are gradually changing. While older generations continue to use their local languages, younger parents increasingly communicate in Hindi, and children grow up with greater exposure to Hindi and English through schooling, digital media and wider social contact. As a result, even members of the same family may no longer share equal knowledge of their ancestral language.\n\nThis lecture explores the changing linguistic and cultural landscape of Kinnaur through everyday examples. It introduces the distinction between language and dialect, examines the constitutional recognition of languages in India, and discusses the challenges faced by non-scheduled and predominantly oral languages. Particular attention is given to the influence of education, migration, modernisation and changing communication practices on local languages and oral traditions. Drawing on examples from Kinnaur and the educational possibilities outlined in the National Education Policy 2020, the lecture considers practical ways to strengthen the visibility, use and intergenerational transmission of local languages. It argues that preserving linguistic diversity requires not only documentation and institutional recognition but also opportunities for communities, particularly children, to learn and use their languages in everyday life."
+  }
+]

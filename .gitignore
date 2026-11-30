@@ -5,3 +5,7 @@ __pycache__/
 # Local scratch & temp
 .DS_Store
 Thumbs.db
+BBP_Conference_Brochure_*.pdf
+extract_assets.py
+assets/extracted/
+assets/img/
