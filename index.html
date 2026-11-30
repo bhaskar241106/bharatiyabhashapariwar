@@ -821,24 +821,44 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(18, 36, 33, 0.95);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
-      padding: 10px 16px env(safe-area-inset-bottom, 10px);
+      background: rgba(18, 36, 33, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 12px;
+      padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px));
       z-index: 990;
-      box-shadow: 0 -8px 24px rgba(0,0,0,0.25);
+      box-shadow: 0 -8px 28px rgba(0,0,0,0.3);
     }
     .mobile-bottom-inner {
       display: flex;
+      align-items: center;
+      justify-content: space-between;
       gap: 8px;
-      max-width: 500px;
+      max-width: 480px;
       margin: 0 auto;
+      width: 100%;
     }
     .mobile-bottom-inner .btn {
       flex: 1;
-      font-size: 13.5px;
-      padding: 10px 8px;
+      font-size: 12.5px;
+      padding: 9px 4px;
+      white-space: nowrap;
+      gap: 5px;
+      min-width: 0;
+      justify-content: center;
+    }
+
+    /* Portal QR Card */
+    .portal-qr-card {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 28px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      align-items: center;
     }
 
     /* Toast Notification */
@@ -905,77 +925,148 @@
     }
 
     @media (max-width: 860px) {
-      .concept-grid { grid-template-columns: 1fr; gap: 24px; }
-      .submission-grid { grid-template-columns: 1fr; gap: 24px; }
-      .venue-grid { grid-template-columns: 1fr; gap: 24px; }
-      .patrons-grid { grid-template-columns: 1fr; }
+      .concept-grid { grid-template-columns: 1fr !important; gap: 24px; }
+      .submission-grid { grid-template-columns: 1fr !important; gap: 24px; }
+      .venue-grid { grid-template-columns: 1fr !important; gap: 24px; }
+      .patrons-grid { grid-template-columns: 1fr !important; }
       .brochure-flex { flex-direction: column; align-items: stretch; text-align: left; }
       .brochure-actions { width: 100%; flex-direction: row; }
       .brochure-actions .btn { flex: 1; text-align: center; }
-      .speaker-card-featured { grid-template-columns: 1fr; }
+      .speaker-card-featured { grid-template-columns: 1fr !important; }
       .speaker-card-featured .speaker-img-wrap { height: 260px; }
     }
 
     @media (max-width: 768px) {
-      section { padding: 56px 0; }
-      .container { padding: 0 20px; }
-      .scripts-grid { grid-template-columns: repeat(4, 1fr); }
-      .registration-grid { grid-template-columns: 1fr; max-width: 440px; }
+      section { padding: 52px 0; }
+      .container { padding: 0 16px; }
+      
+      /* Mobile Liquid Navbar - Symmetrical, Centered & Clean */
+      .liquid-nav-wrapper {
+        top: 8px;
+        padding: 0 8px;
+        width: 100%;
+      }
+      .liquid-nav {
+        width: 100%;
+        padding: 6px 8px 6px 12px;
+        border-radius: var(--radius-full);
+        gap: 8px;
+      }
+      .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+        flex: 1;
+      }
+      .nav-brand img {
+        height: 26px;
+        width: auto;
+        flex-shrink: 0;
+      }
+      .nav-divider { display: none; }
+      .nav-brand-title {
+        font-size: 13px;
+        line-height: 1.15;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .nav-brand-sub { display: none; }
+      
+      .nav-btn-brochure { display: none !important; }
+      .nav-btn-submit { display: none !important; }
+      .mobile-toggle {
+        display: flex !important;
+        width: 36px !important;
+        height: 36px !important;
+        border-radius: 50% !important;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      /* Hero Section on Mobile */
       .hero-campus-wrapper {
         background-attachment: scroll !important;
-        padding-top: 88px;
-        padding-bottom: 44px;
+        padding-top: 84px;
+        padding-bottom: 40px;
       }
-      .nav-btn-submit { display: none !important; }
+      .hero-actions-group {
+        flex-direction: column;
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto 36px;
+      }
+      .hero-actions-group .btn { width: 100%; }
+      .hero-facts-grid { grid-template-columns: 1fr; gap: 14px; }
+
+      .themes-grid { grid-template-columns: 1fr; gap: 14px; }
+      .scripts-grid { grid-template-columns: repeat(4, 1fr); }
+      .registration-grid { grid-template-columns: 1fr; max-width: 440px; }
+
+      /* Portal QR Card */
+      .portal-qr-card {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+        padding: 22px 16px;
+        gap: 18px;
+      }
+      .portal-qr-card .portal-qr-box {
+        margin: 0 auto;
+      }
+      .portal-qr-card .portal-link-row {
+        justify-content: center;
+      }
+
+      /* Sticky Bottom Bar */
       .mobile-bottom-bar { display: block; }
-      body { padding-bottom: 64px; }
+      body { padding-bottom: 68px; }
       .back-to-top { bottom: 80px; right: 16px; }
       #toast { bottom: 84px; }
     }
 
-    @media (max-width: 600px) {
-      .liquid-nav-wrapper { top: 8px; padding: 0 10px; }
-      .liquid-nav { padding: 6px 14px; }
-      .nav-brand img { height: 30px; }
-      .nav-brand-title { font-size: 13.5px; }
-      .nav-brand-sub { display: none; }
-      .nav-divider { display: none; }
-      .nav-btn-brochure { padding: 6px 12px !important; font-size: 12px !important; }
-      .nav-btn-brochure span { display: none; }
-      
-      .hero-facts-grid { grid-template-columns: 1fr; gap: 14px; }
-      .hero-actions-group { flex-direction: column; width: 100%; max-width: 340px; margin: 0 auto 36px; }
-      .hero-actions-group .btn { width: 100%; }
-      
-      .modal-box { padding: 24px 18px; width: 95%; max-height: 92vh; }
-    }
-
     @media (max-width: 480px) {
       body { font-size: 16px; }
-      .container { padding: 0 14px; }
-      section { padding: 44px 0; }
-      .section-header { margin-bottom: 28px; }
+      .container { padding: 0 12px; }
+      section { padding: 40px 0; }
+      .section-header { margin-bottom: 24px; }
       .section-title { font-size: 1.85rem; }
-      .section-sub { font-size: 15px; }
+      .section-sub { font-size: 14.5px; }
+
+      .liquid-nav-wrapper { padding: 0 6px; top: 6px; }
+      .liquid-nav { padding: 5px 6px 5px 10px; }
+      .nav-brand img { height: 24px; }
+      .nav-brand-title { font-size: 12px; }
       
       .scripts-grid { grid-template-columns: repeat(3, 1fr); gap: 8px 6px; }
       .script-char-campus { font-size: 26px; }
-      .script-title-campus { font-size: 11.5px; }
-      .script-sub-campus { font-size: 10px; }
+      .script-title-campus { font-size: 11px; }
+      .script-sub-campus { font-size: 9.5px; }
       .script-item-campus { padding: 8px 4px; }
       
-      .glass-card { padding: 20px 16px !important; }
-      .hero-facts-card { padding: 18px 16px; }
-      .scripts-panel-campus { padding: 18px 12px; }
+      .glass-card { padding: 18px 14px !important; }
+      .hero-facts-card { padding: 18px 14px; }
+      .scripts-panel-campus { padding: 16px 10px; }
       
-      .timeline-date { font-size: 18px; }
-      .btn { padding: 9px 18px; font-size: 13.5px; }
+      .timeline-date { font-size: 17px; }
+      .tab-btn { padding: 6px 12px; font-size: 12px; }
+      .btn { padding: 9px 16px; font-size: 13px; }
+
+      .brochure-actions { flex-direction: column !important; }
+      .brochure-actions .btn { width: 100% !important; }
+
+      /* Modal on small phone */
+      .modal-backdrop { padding: 12px 8px; }
+      .modal-box { padding: 20px 14px; width: 100%; border-radius: var(--radius-md); max-height: 94vh; }
+      .speaker-header-row img { width: 64px !important; height: 64px !important; }
+      .speaker-header-row h3 { font-size: 20px !important; }
     }
 
     @media (max-width: 360px) {
-      .nav-brand-title { font-size: 12px; }
+      .nav-brand-title { font-size: 11px; }
       .scripts-grid { grid-template-columns: repeat(2, 1fr); }
-      .btn { padding: 8px 14px; font-size: 13px; }
+      .btn { padding: 8px 12px; font-size: 12.5px; }
     }
   </style>
 </head>
@@ -2158,7 +2249,7 @@
       </div>
 
       <!-- Campus Architecture & Details -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 36px; margin-bottom: 48px; align-items: center;" class="venue-grid">
+      <div class="venue-grid" style="margin-bottom: 48px; align-items: center;">
         <div class="glass-card" style="padding: 0; overflow: hidden; border-radius: var(--radius-md);">
           <img src="assets/images/vitap_admin_building.jpg" alt="VIT-AP University Administrative Building and Campus Grounds" style="width: 100%; height: 340px; object-fit: cover; display: block;">
         </div>
@@ -2271,8 +2362,8 @@
       </div>
 
       <!-- QR Code & Portal Sync Card -->
-      <div style="display: grid; grid-template-columns: auto 1fr; gap: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 28px; align-items: center;" class="concept-grid">
-        <div style="background: #FFFFFF; padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--line); width: 140px; height: 140px; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+      <div class="portal-qr-card">
+        <div class="portal-qr-box" style="background: #FFFFFF; padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--line); width: 140px; height: 140px; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
           <img src="assets/images/qr_code.png" alt="Official Website QR Code" style="width: 100%; height: 100%; object-fit: contain;">
         </div>
 
@@ -2282,8 +2373,8 @@
           <p style="font-size: 15px; color: var(--ink-soft); line-height: 1.6; margin-bottom: 12px;">
             Scan this official QR code with your smartphone camera to access the live conference website, thematic track updates, registration details, and speaker directory:
           </p>
-          <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-            <a href="https://bharatiyabhashapariwar.vercel.app" target="_blank" rel="noopener" style="font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--forest-primary);">
+          <div class="portal-link-row" style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+            <a href="https://bharatiyabhashapariwar.vercel.app" target="_blank" rel="noopener" style="font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--forest-primary); word-break: break-all;">
               bharatiyabhashapariwar.vercel.app &rarr;
             </a>
             <span style="font-size: 13px; color: var(--muted);">(Full call for papers, themes and updates)</span>
